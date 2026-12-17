@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qrrmhhrye6gyjhfqa895yh4wumx0p4cm087v3muclpx58gkyejcw4u3k67tt0j3w6mfek7mym8543sgws455pq7j5vgs7dt06d
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded vilitas metadata to bucket
+ℹ Waiting for tx completion: 4c34952eec44de6994dba7b82a3c46a051ec057d25f4ec6c7d655bfa61d41632
+✔ Tx completed

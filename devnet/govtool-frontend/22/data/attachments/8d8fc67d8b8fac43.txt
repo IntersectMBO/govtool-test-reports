@@ -1,0 +1,9 @@
+✔ Uploaded Estrella-e5ef72d1 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 1bb4d0a978a5b5ae8af04a36ab7b54a29930c525e99d15df1d4a15c2b5bf8dad
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 75997ce0-7d56-46ab-9368-4da2907cdc79-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 917c69c0e7b847ada16e6cc779be44027145b270d168884cd58d0270fc67d763
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

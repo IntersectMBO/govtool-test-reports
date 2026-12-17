@@ -1,0 +1,4 @@
+✔ Uploaded Zoey-9c7e7dd9 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: bcc8fe4ed0c64f4ce773ce2fd0234e67648134278533a25640797d11124b8489
+✔ Tx completed

@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qqphtjh03saw5zchfcs8swg2zfz28ey3my4f33tlltpzyf65x2604vf9teztaqs50lremvdw99xmn2wwe8p8wmmpnyzqcvfcm4
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded desparatus metadata to bucket
+ℹ Waiting for tx completion: 72523fc7477503f2e219c3e061c199d9cc2507de5059f9a36da443cb5e26324c
+✔ Tx completed

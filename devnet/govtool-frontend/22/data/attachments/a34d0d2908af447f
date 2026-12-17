@@ -1,0 +1,307 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 11-budget-proposals-archive/budgetProposalsArchive.spec.ts >> Budget proposals archive list >> 11B_1. Should search budget proposals by title
+- Location: tests/11-budget-proposals-archive/budgetProposalsArchive.spec.ts:63:7
+
+# Error details
+
+```
+Error: expect(received).toContain(expected) // indexOf
+
+Expected substring: "real world investment for treasury growth"
+Received string:    "cardano cloud: no-compromise dapps – easy code, fully verified, serverless"
+
+Call Log:
+- Test timeout of 90000ms exceeded
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img "Cardano GovTool" [ref=e14]
+        - navigation "Main" [ref=e15]:
+          - link "Home" [ref=e16] [cursor=pointer]:
+            - /url: /
+          - link "DRep Directory" [ref=e17] [cursor=pointer]:
+            - /url: /dreps
+          - link "Governance Actions" [ref=e18] [cursor=pointer]:
+            - /url: /actions
+          - link "Governance Activity" [ref=e19] [cursor=pointer]:
+            - /url: /activity
+          - link "Guides" [ref=e20] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+        - generic [ref=e21]:
+          - button "Global Search" [ref=e22] [cursor=pointer]
+          - button [ref=e26] [cursor=pointer]
+    - status [ref=e31]:
+      - paragraph [ref=e32]: The 2025 budget process is closed. This is a read-only archive of the 2025 budget proposals, their versions, DRep poll results and comments.
+    - main [ref=e33]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "2025 Budget Proposals" [level=1] [ref=e38]
+          - generic [ref=e39]:
+            - textbox "Search by name or proposer..." [active] [ref=e44]: Real World Investment for Treasury Growth
+            - generic [ref=e45]:
+              - button "Filter:" [ref=e46] [cursor=pointer]
+              - 'button "Sort: Newest" [ref=e48] [cursor=pointer]'
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]:
+              - heading "Research" [level=2] [ref=e54]
+              - button "Show all" [ref=e55] [cursor=pointer]
+            - generic [ref=e56]:
+              - button "previous" [ref=e57] [cursor=pointer]
+              - button "next" [ref=e60] [cursor=pointer]
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e73]:
+                - generic [ref=e74]:
+                  - heading "Real World Investment for Treasury Growth" [level=3] [ref=e75]
+                  - heading "@jose.velazquez" [level=5] [ref=e76]
+                - button [ref=e77] [cursor=pointer]
+              - generic [ref=e78]:
+                - paragraph [ref=e79]: Budget category
+                - paragraph [ref=e81]: Research
+              - generic [ref=e82]:
+                - paragraph [ref=e83]: Proposal benefit
+                - paragraph [ref=e86]: This proposal delivers a fully open-source tokenization platform that positions Cardano as a leader in real-world asset (RWA) innovation. By creating a secure, compliant, and extensible framework for issuing programmable assets, the platform lays the foundation for sustainable economic models that…
+              - generic [ref=e87]:
+                - paragraph [ref=e88]: Budget Requested
+                - paragraph [ref=e89]: ₳ 550,000
+                - paragraph [ref=e90]: 385,000 USD
+              - paragraph [ref=e93]: "Proposed on: 5 April 2025"
+              - generic [ref=e97]:
+                - generic [ref=e98]:
+                  - button "comments" [disabled]:
+                    - generic "comments": "13"
+                - paragraph [ref=e99]: "Poll: Yes 1 · No 12"
+            - link [ref=e101] [cursor=pointer]:
+              - /url: /budget/139
+              - button "View Details" [ref=e102]
+    - contentinfo [ref=e109]:
+      - generic [ref=e110]:
+        - generic [ref=e111]:
+          - img "Cardano GovTool" [ref=e112]
+          - paragraph [ref=e113]: A clearer connection to Cardano governance.
+          - generic [ref=e114]:
+            - link "Guides" [ref=e115] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e116] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e117] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e118]:
+          - paragraph [ref=e119]: © 2026 GovTool
+          - generic [ref=e120]:
+            - link "Privacy policy" [ref=e121] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e122] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e123] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e124] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1   | import environments from "@constants/environments";
+  2   | import { test } from "@fixtures/walletExtension";
+  3   | import { setAllureEpic } from "@helpers/allure";
+  4   | import { injectLogger } from "@helpers/page";
+  5   | import { extractProposalIdFromUrl } from "@helpers/string";
+  6   | import BudgetDiscussionDetailsPage from "@pages/budgetDiscussionDetailsPage";
+  7   | import BudgetDiscussionPage, {
+  8   |   BUDGET_ARCHIVE_PATH,
+  9   |   BUDGET_DISCUSSION_API,
+  10  | } from "@pages/budgetDiscussionPage";
+  11  | import { expect, Locator, Page } from "@playwright/test";
+  12  | import { BudgetArchiveListItem, BudgetDiscussionEnum } from "@types";
+  13  | 
+  14  | // The 2025 budget proposals are a read-only archive served from static files
+  15  | // under /budget-proposals-2025; nothing here calls a backend for them.
+  16  | 
+  17  | test.beforeEach(async ({}) => {
+  18  |   await setAllureEpic("11. Budget Proposals Archive");
+  19  | });
+  20  | 
+  21  | const recordBudgetDiscussionApiCalls = (page: Page) => {
+  22  |   const calls: string[] = [];
+  23  |   page.on("request", (request) => {
+  24  |     if (BUDGET_DISCUSSION_API.test(request.url())) calls.push(request.url());
+  25  |   });
+  26  |   return calls;
+  27  | };
+  28  | 
+  29  | const pickDiscussion = (
+  30  |   items: BudgetArchiveListItem[],
+  31  |   predicate: (item: BudgetArchiveListItem) => boolean
+  32  | ) => {
+  33  |   const item = items.find(predicate);
+  34  |   expect(item, "No archived budget proposal matches").toBeTruthy();
+  35  |   return item;
+  36  | };
+  37  | 
+  38  | test("11A. Should show the budget proposals archive in disconnect state", async ({
+  39  |   page,
+  40  | }) => {
+  41  |   const apiCalls = recordBudgetDiscussionApiCalls(page);
+  42  |   const budgetDiscussionPage = new BudgetDiscussionPage(page);
+  43  |   await budgetDiscussionPage.goto();
+  44  | 
+  45  |   await expect(budgetDiscussionPage.archiveBanner).toBeVisible();
+  46  |   await expect(
+  47  |     page.getByRole("heading", { name: "2025 Budget Proposals" })
+  48  |   ).toBeVisible();
+  49  |   await expect(
+  50  |     page.getByTestId("propose-a-budget-discussion-button")
+  51  |   ).toHaveCount(0);
+  52  |   expect(apiCalls).toEqual([]);
+  53  | });
+  54  | 
+  55  | test.describe("Budget proposals archive list", () => {
+  56  |   let budgetDiscussionPage: BudgetDiscussionPage;
+  57  | 
+  58  |   test.beforeEach(async ({ page }) => {
+  59  |     budgetDiscussionPage = new BudgetDiscussionPage(page);
+  60  |     await budgetDiscussionPage.goto();
+  61  |   });
+  62  | 
+  63  |   test("11B_1. Should search budget proposals by title", async () => {
+  64  |     const { items } = await budgetDiscussionPage.fetchArchiveList();
+  65  |     const proposalName =
+  66  |       items[Math.floor(Math.random() * items.length)].attributes
+  67  |         .bd_proposal_detail.data.attributes.proposal_name;
+  68  | 
+  69  |     await budgetDiscussionPage.searchInput.fill(proposalName);
+  70  | 
+  71  |     await expect(async () => {
+  72  |       const proposalCards = await budgetDiscussionPage.getAllProposals();
+  73  |       for (const proposalCard of proposalCards) {
+  74  |         const title = await proposalCard
+  75  |           .getByTestId("budget-discussion-title")
+  76  |           .textContent();
+  77  |         expect(title.toLowerCase()).toContain(proposalName.toLowerCase());
+  78  |       }
+> 79  |     }).toPass();
+      |        ^ Error: expect(received).toContain(expected) // indexOf
+  80  |   });
+  81  | 
+  82  |   test("11B_2. Should filter budget proposals by categories", async () => {
+  83  |     test.slow();
+  84  |     await budgetDiscussionPage.filterBtn.click();
+  85  | 
+  86  |     await budgetDiscussionPage.applyAndValidateFilters(
+  87  |       Object.values(BudgetDiscussionEnum)
+  88  |     );
+  89  |   });
+  90  | 
+  91  |   test("11B_3. Should sort budget proposals", async () => {
+  92  |     test.slow();
+  93  |     await budgetDiscussionPage.showAll(BudgetDiscussionEnum.Core);
+  94  | 
+  95  |     const title = (card: Locator) =>
+  96  |       card.getByTestId("budget-discussion-title").innerText();
+  97  |     const proposer = async (card: Locator) =>
+  98  |       (await card.getByTestId("budget-discussion-creator").innerText()).replace(
+  99  |         /^@/,
+  100 |         ""
+  101 |       );
+  102 |     const comments = async (card: Locator) =>
+  103 |       Number(await card.locator('[data-testid$="-comment-count"]').innerText());
+  104 |     const proposedOn = async (card: Locator) =>
+  105 |       Date.parse(await card.getByTestId("proposed-date").innerText());
+  106 |     const ascending = (a: string, b: string) =>
+  107 |       a.localeCompare(b, undefined, { sensitivity: "base" }) <= 0;
+  108 |     const descending = (a: string, b: string) => ascending(b, a);
+  109 | 
+  110 |     await budgetDiscussionPage.sortAndValidate(
+  111 |       "Oldest",
+  112 |       proposedOn,
+  113 |       (a, b) => a <= b
+  114 |     );
+  115 |     await budgetDiscussionPage.sortAndValidate(
+  116 |       "Newest",
+  117 |       proposedOn,
+  118 |       (a, b) => a >= b
+  119 |     );
+  120 |     await budgetDiscussionPage.sortAndValidate(
+  121 |       "Most comments",
+  122 |       comments,
+  123 |       (a, b) => a >= b
+  124 |     );
+  125 |     await budgetDiscussionPage.sortAndValidate(
+  126 |       "Least comments",
+  127 |       comments,
+  128 |       (a, b) => a <= b
+  129 |     );
+  130 |     await budgetDiscussionPage.sortAndValidate("Name A-Z", title, ascending);
+  131 |     await budgetDiscussionPage.sortAndValidate("Name Z-A", title, descending);
+  132 |     await budgetDiscussionPage.sortAndValidate(
+  133 |       "Proposer A-Z",
+  134 |       proposer,
+  135 |       ascending
+  136 |     );
+  137 |     await budgetDiscussionPage.sortAndValidate(
+  138 |       "Proposer Z-A",
+  139 |       proposer,
+  140 |       descending
+  141 |     );
+  142 |   });
+  143 | });
+  144 | 
+  145 | test("11C. Should show every proposal of a category on its category page", async ({
+  146 |   browser,
+  147 | }) => {
+  148 |   await Promise.all(
+  149 |     Object.values(BudgetDiscussionEnum).map(async (category) => {
+  150 |       const context = await browser.newContext();
+  151 |       const page = await context.newPage();
+  152 |       injectLogger(page);
+  153 | 
+  154 |       const budgetDiscussionPage = new BudgetDiscussionPage(page);
+  155 |       await budgetDiscussionPage.goto();
+  156 |       const { items } = await budgetDiscussionPage.fetchArchiveList();
+  157 |       const expectedType =
+  158 |         category === BudgetDiscussionEnum.NoCategory
+  159 |           ? "None of these"
+  160 |           : category;
+  161 |       const expectedCount = items.filter(
+  162 |         (item) =>
+  163 |           item.attributes.bd_psapb.data.attributes.type_name.data.attributes
+  164 |             .type_name === expectedType
+  165 |       ).length;
+  166 | 
+  167 |       await budgetDiscussionPage.showAll(category);
+  168 |       await expect(page).toHaveURL(/\/budget\/category\//);
+  169 |       await expect(budgetDiscussionPage.backToListBtn).toBeVisible();
+  170 | 
+  171 |       const proposalCards = await budgetDiscussionPage.getAllProposals();
+  172 |       expect(proposalCards).toHaveLength(expectedCount);
+  173 |       for (const proposalCard of proposalCards) {
+  174 |         await expect(
+  175 |           proposalCard.getByTestId("budget-discussion-type")
+  176 |         ).toHaveText(expectedType);
+  177 |       }
+  178 |       await context.close();
+  179 |     })
+```

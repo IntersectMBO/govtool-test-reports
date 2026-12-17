@@ -1,0 +1,4 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Addie.jsonld metadata to bucket
+ℹ Waiting for tx completion: dcdd29c5e941cf65644fe47194faa17c6211838b219723fb34ce36d36eedc6dd
+✔ Tx completed

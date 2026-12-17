@@ -1,0 +1,6 @@
+✔ Uploaded Urban-f0935baa metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 3d65b8c6-bfba-4adb-8e7f-8ed42339dce8-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 636b943619c5ac119e023b93c26a54f096b085f1af7f25b4704af0e0cdd935f9
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

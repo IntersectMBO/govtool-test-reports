@@ -1,0 +1,358 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 9-governance-action-history/governance-action-history.spec.ts >> Governance action history page >> actionRecord sorting and filtering >> 9C_1A. Should filter Governance Action Type on governance actions page in disconnect state
+- Location: tests/9-governance-action-history/governance-action-history.spec.ts:26:9
+
+# Error details
+
+```
+Error: An actionRecord type Treasury Withdrawals does not contain on Ratified
+
+expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img "Cardano GovTool" [ref=e14]
+        - generic [ref=e15]:
+          - button "Global Search" [ref=e16] [cursor=pointer]
+          - button "Connect" [ref=e20] [cursor=pointer]
+          - button "Open menu" [ref=e21] [cursor=pointer]
+    - main [ref=e23]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - heading "Governance actions" [level=1] [ref=e30]
+              - paragraph [ref=e31]: Explore proposals shaping Cardano. Review the details, follow voting progress and take part in decisions that move the ecosystem forward.
+            - button [ref=e32] [cursor=pointer]
+          - region "Governance action figures" [ref=e38]:
+            - generic [ref=e39]:
+              - generic [ref=e40]: Total Actions
+              - generic [ref=e46]: "29"
+            - generic [ref=e47]:
+              - generic [ref=e48]: Voting Now
+              - generic [ref=e53]: "14"
+            - generic [ref=e54]:
+              - generic [ref=e55]: Expiring Soon
+              - generic [ref=e59]: "14"
+            - generic [ref=e60]:
+              - generic [ref=e61]: Enacted
+              - generic [ref=e66]: "14"
+          - navigation "Governance Actions" [ref=e68]:
+            - link "Proposed Governance Actions" [ref=e69] [cursor=pointer]:
+              - /url: /proposals
+            - link "Live Voting" [ref=e70] [cursor=pointer]:
+              - /url: /actions
+            - link "Outcomes" [ref=e71] [cursor=pointer]:
+              - /url: /actions/history
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - textbox "Search Action..." [ref=e79]
+            - button "Filters (1)" [expanded] [ref=e80] [cursor=pointer]
+            - 'button "Sort: Newest First" [ref=e82] [cursor=pointer]':
+              - text: "Sort:"
+              - generic [ref=e83]: Newest First
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - checkbox "All statuses" [ref=e88] [cursor=pointer]
+              - checkbox "Expired" [ref=e94] [cursor=pointer]
+              - checkbox "Enacted" [ref=e105] [cursor=pointer]
+              - checkbox "Ratified" [checked] [active] [ref=e111] [cursor=pointer]
+            - generic [ref=e120]:
+              - button "All Governance Actions 15" [pressed] [ref=e121] [cursor=pointer]:
+                - generic [ref=e124]: All Governance Actions
+                - generic [ref=e125]: "15"
+              - button "Info 0" [ref=e126] [cursor=pointer]:
+                - generic [ref=e130]: Info
+                - generic [ref=e131]: "0"
+              - button "Treasury Withdrawal 11" [ref=e132] [cursor=pointer]:
+                - generic [ref=e140]: Treasury Withdrawal
+                - generic [ref=e141]: "11"
+              - button "Parameter Change 1" [ref=e142] [cursor=pointer]:
+                - generic [ref=e145]: Parameter Change
+                - generic [ref=e146]: "1"
+              - button "Hard Fork 0" [ref=e147] [cursor=pointer]:
+                - generic [ref=e154]: Hard Fork
+                - generic [ref=e155]: "0"
+              - button "New Constitution 1" [ref=e156] [cursor=pointer]:
+                - generic [ref=e161]: New Constitution
+                - generic [ref=e162]: "1"
+              - button "New Committee 1" [ref=e163] [cursor=pointer]:
+                - generic [ref=e170]: New Committee
+                - generic [ref=e171]: "1"
+              - button "No Confidence 1" [ref=e172] [cursor=pointer]:
+                - generic [ref=e178]: No Confidence
+                - generic [ref=e179]: "1"
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - article [ref=e184]:
+                - generic [ref=e185]:
+                  - generic [ref=e186]:
+                    - generic [ref=e187]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e188] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1lsa2vn2yhhz8xhlylrh8je0dey3aqfn6y3mz6ezrv7v090t4u3fqqx9rl57
+                  - generic [ref=e189]: Enacted
+                - generic [ref=e193]:
+                  - generic [ref=e194]:
+                    - generic [ref=e195]: Submitted
+                    - generic [ref=e196]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e198]:
+                    - generic [ref=e199]: Ratified
+                    - generic [ref=e200]: Dec 17, 2026 · Epoch 4
+              - article [ref=e201]:
+                - generic [ref=e202]:
+                  - generic [ref=e203]:
+                    - generic [ref=e204]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e205] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1542qhaglr2s6c87psufx4mre6yvygjf9qwz02s09myt9dp67pw5sqr6krm6
+                  - generic [ref=e206]: Enacted
+                - generic [ref=e210]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: Submitted
+                    - generic [ref=e213]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e215]:
+                    - generic [ref=e216]: Ratified
+                    - generic [ref=e217]: Dec 17, 2026 · Epoch 4
+              - article [ref=e218]:
+                - generic [ref=e219]:
+                  - generic [ref=e220]:
+                    - generic [ref=e221]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e222] [cursor=pointer]:
+                      - /url: /actions/history/gov_action19cv8w6x8mttl6w3vc9t9errztkrrklng2dvlcjgwxmag384qa7usqj7az78
+                  - generic [ref=e223]: Enacted
+                - generic [ref=e227]:
+                  - generic [ref=e228]:
+                    - generic [ref=e229]: Submitted
+                    - generic [ref=e230]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e232]:
+                    - generic [ref=e233]: Ratified
+                    - generic [ref=e234]: Dec 17, 2026 · Epoch 4
+              - article [ref=e235]:
+                - generic [ref=e236]:
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e239] [cursor=pointer]:
+                      - /url: /actions/history/gov_action12vxgcdrvl8c9xfadjvnzyly3y3vfmsjj5rd6kfuwsfcfvurcu65qq54sm2j
+                  - generic [ref=e240]: Enacted
+                - generic [ref=e244]:
+                  - generic [ref=e245]:
+                    - generic [ref=e246]: Submitted
+                    - generic [ref=e247]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e249]:
+                    - generic [ref=e250]: Ratified
+                    - generic [ref=e251]: Dec 17, 2026 · Epoch 4
+              - article [ref=e252]:
+                - generic [ref=e253]:
+                  - generic [ref=e254]:
+                    - generic [ref=e255]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e256] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1pssl0mlsswarrt4acctyw4gk63es3z09wd4vcd4y4ypjt5nju7vqq0kvpq0
+                  - generic [ref=e257]: Enacted
+                - generic [ref=e261]:
+                  - generic [ref=e262]:
+                    - generic [ref=e263]: Submitted
+                    - generic [ref=e264]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e266]:
+                    - generic [ref=e267]: Ratified
+                    - generic [ref=e268]: Dec 17, 2026 · Epoch 4
+              - article [ref=e269]:
+                - generic [ref=e270]:
+                  - generic [ref=e271]:
+                    - generic [ref=e272]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e273] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1vetaakp4emt2v0nunv897fh6aarh6tv8ltwu4pm09nlnt6q9lz9qqe00se3
+                  - generic [ref=e274]: Enacted
+                - generic [ref=e278]:
+                  - generic [ref=e279]:
+                    - generic [ref=e280]: Submitted
+                    - generic [ref=e281]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e283]:
+                    - generic [ref=e284]: Ratified
+                    - generic [ref=e285]: Dec 17, 2026 · Epoch 4
+              - article [ref=e286]:
+                - generic [ref=e287]:
+                  - generic [ref=e288]:
+                    - generic [ref=e289]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e290] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1w0v8gp74agzulgury783xvs3lgh04c0tnx5lwvmv0huhjazxvafsq83dk5x
+                  - generic [ref=e291]: Enacted
+                - generic [ref=e295]:
+                  - generic [ref=e296]:
+                    - generic [ref=e297]: Submitted
+                    - generic [ref=e298]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e300]:
+                    - generic [ref=e301]: Ratified
+                    - generic [ref=e302]: Dec 17, 2026 · Epoch 4
+              - article [ref=e303]:
+                - generic [ref=e304]:
+                  - generic [ref=e305]:
+                    - generic [ref=e306]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e307] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1kmk0uwd7naawrdx7mraww5wy36wnhayasfrpys92q74pyf4c56lsqxqddgk
+                  - generic [ref=e308]: Enacted
+                - generic [ref=e312]:
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: Submitted
+                    - generic [ref=e315]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e317]:
+                    - generic [ref=e318]: Ratified
+                    - generic [ref=e319]: Dec 17, 2026 · Epoch 4
+              - article [ref=e320]:
+                - generic [ref=e321]:
+                  - generic [ref=e322]:
+                    - generic [ref=e323]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e324] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1g7hsjzn4r2uh6n2pm9urx9wm3asa3rv25kq9hchk2ll2mk5stgtqqsnyd5r
+                  - generic [ref=e325]: Enacted
+                - generic [ref=e329]:
+                  - generic [ref=e330]:
+                    - generic [ref=e331]: Submitted
+                    - generic [ref=e332]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e334]:
+                    - generic [ref=e335]: Ratified
+                    - generic [ref=e336]: Dec 17, 2026 · Epoch 4
+              - article [ref=e337]:
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - generic [ref=e340]: Treasury Withdrawals
+                    - link "Devnet treasury proposal 20261217T050250" [ref=e341] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1v5qw4p2lnlhr87xqwtnqcac9f96z42u44v56j9uc7p6f8nu8avvqq4xwf66
+                  - generic [ref=e342]: Enacted
+                - generic [ref=e346]:
+                  - generic [ref=e347]:
+                    - generic [ref=e348]: Submitted
+                    - generic [ref=e349]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: Ratified
+                    - generic [ref=e353]: Dec 17, 2026 · Epoch 4
+              - article [ref=e354]:
+                - generic [ref=e355]:
+                  - generic [ref=e356]:
+                    - generic [ref=e357]: New Constitution
+                    - link "Devnet constitution proposal 20261217T050250" [ref=e358] [cursor=pointer]:
+                      - /url: /actions/history/gov_action18x0tm2px05qlup77nykku2an0g2ts0wv6z4zxy3nklfk5pzk7shsqzeu5z9
+                  - generic [ref=e359]: Enacted
+                - generic [ref=e363]:
+                  - generic [ref=e364]:
+                    - generic [ref=e365]: Submitted
+                    - generic [ref=e366]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e368]:
+                    - generic [ref=e369]: Ratified
+                    - generic [ref=e370]: Dec 17, 2026 · Epoch 3
+              - article [ref=e371]:
+                - generic [ref=e372]:
+                  - generic [ref=e373]:
+                    - generic [ref=e374]: Update Committee
+                    - link "Devnet committee proposal 20261217T050250" [ref=e375] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1t02xcknlptjp4t0mkv0k8jnkagu7gy06ds56sk5scms4yu8n4qvsque6xr6
+                  - generic [ref=e376]: Enacted
+                - generic [ref=e380]:
+                  - generic [ref=e381]:
+                    - generic [ref=e382]: Submitted
+                    - generic [ref=e383]: Dec 17, 2026 · Epoch 1
+                  - generic [ref=e385]:
+                    - generic [ref=e386]: Ratified
+                    - generic [ref=e387]: Dec 17, 2026 · Epoch 2
+            - button "Show More Actions" [ref=e389] [cursor=pointer]
+    - contentinfo [ref=e390]:
+      - generic [ref=e391]:
+        - generic [ref=e392]:
+          - img "Cardano GovTool" [ref=e393]
+          - paragraph [ref=e394]: A clearer connection to Cardano governance.
+          - generic [ref=e395]:
+            - link "Guides" [ref=e396] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e397] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e398] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e399]:
+          - paragraph [ref=e400]: © 2026 GovTool
+          - generic [ref=e401]:
+            - link "Privacy policy" [ref=e402] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e403] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e404] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e405] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1  | import { expect } from "@playwright/test";
+  2  | import { Logger } from "./logger";
+  3  | 
+  4  | export async function waitedLoop(
+  5  |   conditionFn,
+  6  |   timeout = 60000,
+  7  |   interval = 2000
+  8  | ) {
+  9  |   const startTime = Date.now();
+  10 |   while (Date.now() - startTime < timeout) {
+  11 |     if (await conditionFn()) return true;
+  12 |     Logger.info("Retrying the function");
+  13 |     await new Promise((resolve) => setTimeout(resolve, interval));
+  14 |   }
+  15 |   return false;
+  16 | }
+  17 | 
+  18 | export async function functionWaitedAssert(
+  19 |   fn,
+  20 |   options: {
+  21 |     timeout?: number;
+  22 |     interval?: number;
+  23 |     message?: string;
+  24 |     name?: string;
+  25 |   } = {}
+  26 | ) {
+  27 |   const startTime = Date.now();
+  28 |   const timeout = options.timeout || 60000;
+  29 |   const interval = options.interval || 2000;
+  30 |   const name = options.name || "";
+  31 | 
+  32 |   while (true) {
+  33 |     try {
+  34 |       await fn();
+  35 |       return true;
+  36 |     } catch (error) {
+  37 |       if (Date.now() - startTime >= timeout) {
+  38 |         // Callers throw strings as well as Errors; keep either's text.
+  39 |         const errorMessage =
+  40 |           options.message || (error instanceof Error ? error.message : String(error));
+  41 |         console.log(errorMessage);
+> 42 |         expect(false, { message: errorMessage }).toBe(true);
+     |                                                  ^ Error: An actionRecord type Treasury Withdrawals does not contain on Ratified
+  43 |       }
+  44 |       Logger.info(`Retrying the function ${name}`);
+  45 |       await new Promise((resolve) => setTimeout(resolve, interval));
+  46 |     }
+  47 |   }
+  48 | }
+  49 | 
+```

@@ -1,0 +1,413 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 2-delegation/delegation.spec.ts >> 2K_2. Should sort DReps
+- Location: tests/2-delegation/delegation.spec.ts:31:5
+
+# Error details
+
+```
+Test timeout of 270000ms exceeded.
+```
+
+```
+Error: page.waitForResponse: Test timeout of 270000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img "Cardano GovTool" [ref=e14]
+        - generic [ref=e15]:
+          - button "Global Search" [ref=e16] [cursor=pointer]
+          - button "Connect" [ref=e20] [cursor=pointer]
+          - button "Open menu" [ref=e21] [cursor=pointer]
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - heading "Find your Delegate Representatives" [level=1] [ref=e27]
+            - paragraph [ref=e28]: Find your designated Representative and explore their role, responsibilities, and representation of your constituency.
+          - button [ref=e29] [cursor=pointer]
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - textbox "Search for a DRep name or ID" [ref=e41]
+            - 'button "Status: Active" [ref=e42] [cursor=pointer]':
+              - text: "Status:"
+              - generic [ref=e43]: Active
+            - 'button "Sort by: Registration date" [active] [ref=e46] [cursor=pointer]':
+              - text: "Sort by:"
+              - generic [ref=e47]: Registration date
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - text: "Active filters:"
+              - generic [ref=e52]: "1"
+            - generic [ref=e53]:
+              - generic [ref=e54]: Active
+              - button "Remove filter Active" [ref=e55] [cursor=pointer]
+            - button "Clear all" [ref=e59] [cursor=pointer]
+          - list [ref=e60]:
+            - listitem [ref=e61]:
+              - article [ref=e62]:
+                - generic [ref=e63]:
+                  - generic [ref=e65]:
+                    - link "Beau" [ref=e66] [cursor=pointer]:
+                      - /url: /dreps/drep17lejh99kday3ew28q53cc6v82l244rtfz79lxsw2rl0qum8s5u8
+                    - generic [ref=e67]: Active
+                  - button "More actions for Beau" [ref=e70] [cursor=pointer]
+                - generic [ref=e75]: Virtus conduco suadeo defendo valens super. Quaerat cibo architecto cursim expedita vestigium callide agnosco tripudio.
+                - generic [ref=e77]:
+                  - generic [ref=e78]:
+                    - generic [ref=e79]:
+                      - generic [ref=e80]: Voting power
+                      - generic [ref=e81]: ₳ 0
+                    - generic [ref=e82]:
+                      - generic [ref=e83]: Delegators
+                      - generic [ref=e84]: "0"
+                  - button "Connect to delegate" [ref=e85] [cursor=pointer]
+            - listitem [ref=e86]:
+              - article [ref=e87]:
+                - generic [ref=e88]:
+                  - generic [ref=e90]:
+                    - link "Herman" [ref=e91] [cursor=pointer]:
+                      - /url: /dreps/drep1lmpgjqdzs5x3v7vuyffd3lkq40gvx0da94gzkwgyvy9nvvnhmw8
+                    - generic [ref=e92]: Active
+                  - button "More actions for Herman" [ref=e95] [cursor=pointer]
+                - generic [ref=e100]: Thorax bene suadeo. Advoco tunc agnitio spes quaerat.
+                - generic [ref=e102]:
+                  - generic [ref=e103]:
+                    - generic [ref=e104]:
+                      - generic [ref=e105]: Voting power
+                      - generic [ref=e106]: ₳ 0
+                    - generic [ref=e107]:
+                      - generic [ref=e108]: Delegators
+                      - generic [ref=e109]: "0"
+                  - button "Connect to delegate" [ref=e110] [cursor=pointer]
+            - listitem [ref=e111]:
+              - article [ref=e112]:
+                - generic [ref=e113]:
+                  - generic [ref=e114]: PD
+                  - generic [ref=e115]:
+                    - link "pytest DRep 1" [ref=e116] [cursor=pointer]:
+                      - /url: /dreps/drep1aj4dn5fwntefh3xxya56sf97p0a7sfrqapuuq3lkr4waxeelmwd
+                    - generic [ref=e117]: Active
+                  - button "More actions for pytest DRep 1" [ref=e120] [cursor=pointer]
+                - generic [ref=e125]: Backend integration test fixture.
+                - generic [ref=e127]:
+                  - generic [ref=e128]:
+                    - generic [ref=e129]:
+                      - generic [ref=e130]: Voting power
+                      - generic [ref=e131]: ₳ 1,000
+                    - generic [ref=e132]:
+                      - generic [ref=e133]: Delegators
+                      - generic [ref=e134]: "1"
+                  - button "Connect to delegate" [ref=e135] [cursor=pointer]
+            - listitem [ref=e136]:
+              - article [ref=e137]:
+                - generic [ref=e138]:
+                  - generic [ref=e139]: PD
+                  - generic [ref=e140]:
+                    - link "pytest DRep 0" [ref=e141] [cursor=pointer]:
+                      - /url: /dreps/drep1xadn8r2e4vcr7p74jnahhq6x4fjswp8umlyykxrfwje2707cqh9
+                    - generic [ref=e142]: Active
+                  - button "More actions for pytest DRep 0" [ref=e145] [cursor=pointer]
+                - generic [ref=e150]: Backend integration test fixture.
+                - generic [ref=e152]:
+                  - generic [ref=e153]:
+                    - generic [ref=e154]:
+                      - generic [ref=e155]: Voting power
+                      - generic [ref=e156]: ₳ 1,000
+                    - generic [ref=e157]:
+                      - generic [ref=e158]: Delegators
+                      - generic [ref=e159]: "1"
+                  - button "Connect to delegate" [ref=e160] [cursor=pointer]
+            - listitem [ref=e161]:
+              - article [ref=e162]:
+                - generic [ref=e163]:
+                  - generic [ref=e164]: AD
+                  - generic [ref=e165]:
+                    - link "adaup devnet DRep 1" [ref=e166] [cursor=pointer]:
+                      - /url: /dreps/drep150neze3lzl7hcnchxppam7ecsw8zd22pjc7rcd78zrte7jmtzvt
+                    - generic [ref=e167]: Active
+                  - button "More actions for adaup devnet DRep 1" [ref=e170] [cursor=pointer]
+                - generic [ref=e175]: Updated at 2026-12-17T05:07:01Z.
+                - generic [ref=e177]:
+                  - generic [ref=e178]:
+                    - generic [ref=e179]:
+                      - generic [ref=e180]: Voting power
+                      - generic [ref=e181]: ₳ 2,010,484
+                    - generic [ref=e182]:
+                      - generic [ref=e183]: Delegators
+                      - generic [ref=e184]: "1"
+                  - button "Connect to delegate" [ref=e185] [cursor=pointer]
+          - navigation "Pagination" [ref=e186]:
+            - generic [ref=e187]:
+              - paragraph [ref=e188]: Showing 1–5 of 5 results
+              - generic [ref=e189]:
+                - paragraph [ref=e190]: "Rows per page:"
+                - generic [ref=e191]:
+                  - combobox [ref=e192] [cursor=pointer]: "12"
+                  - textbox: "12"
+            - generic [ref=e193]:
+              - button "Previous" [disabled]:
+                - generic: ←
+                - text: Previous
+              - paragraph [ref=e194]: Page 1 of 1
+              - button "Next" [disabled]:
+                - text: Next
+                - generic: →
+        - generic [ref=e197]:
+          - generic [ref=e198]:
+            - text: Governance
+            - heading "What is a DRep? Shape Cardano's future with your voice." [level=2] [ref=e199]
+            - paragraph [ref=e200]: Delegated Representatives (DReps) vote on governance actions on behalf of ADA holders. Learn how you can make an impact in Cardano's on-chain democracy.
+          - link "Learn about DReps" [ref=e201] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool/dreps
+    - contentinfo [ref=e204]:
+      - generic [ref=e205]:
+        - generic [ref=e206]:
+          - img "Cardano GovTool" [ref=e207]
+          - paragraph [ref=e208]: A clearer connection to Cardano governance.
+          - generic [ref=e209]:
+            - link "Guides" [ref=e210] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e211] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e212] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e213]:
+          - paragraph [ref=e214]: © 2026 GovTool
+          - generic [ref=e215]:
+            - link "Privacy policy" [ref=e216] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e217] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e218] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e219] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  34  |   );
+  35  | 
+  36  |   readonly delegationErrorModal = this.page.getByTestId(
+  37  |     "delegate-transaction-error-modal"
+  38  |   );
+  39  | 
+  40  |   readonly delegateBtns = this.page.locator(
+  41  |     '[data-testid$="-delegate-button"]'
+  42  |   );
+  43  | 
+  44  |   readonly NoDRepText = this.page.getByText("No DReps found");
+  45  | 
+  46  |   constructor(private readonly page: Page) {}
+  47  | 
+  48  |   get currentPage(): Page {
+  49  |     return this.page;
+  50  |   }
+  51  | 
+  52  |   async goto() {
+  53  |     await this.page.goto(
+  54  |       `${environments.frontendUrl}/dreps`
+  55  |     );
+  56  |   }
+  57  | 
+  58  |   /** Delegates, waits for the transaction to confirm, then closes the review dialog. */
+  59  |   async delegateToDRep(dRepId: string) {
+  60  |     await this.submitDelegation(dRepId);
+  61  |     // The dialog stays open over the page: Close once confirmed, Hide before.
+  62  |     await this.page
+  63  |       .getByTestId("delegation-review-done")
+  64  |       .or(this.page.getByTestId("delegation-review-hide"))
+  65  |       .click();
+  66  |   }
+  67  | 
+  68  |   @withTxConfirmation
+  69  |   private async submitDelegation(dRepId: string) {
+  70  |     await this.searchInput.fill(dRepId);
+  71  |     const delegateBtn = this.page.getByTestId(`${dRepId}-delegate-button`);
+  72  |     await expect(delegateBtn).toBeVisible();
+  73  |     await this.page.getByTestId(`${dRepId}-delegate-button`).click();
+  74  |     // Delegate opens a review dialog; the wallet is asked from there.
+  75  |     await this.continueToWalletBtn.click();
+  76  |   }
+  77  | 
+  78  |   async resetDRepForm() {
+  79  |     if (await this.delegationErrorModal.isVisible()) {
+  80  |       await this.page.getByTestId("confirm-modal-button").click();
+  81  |     }
+  82  |     await this.dRepInput.clear();
+  83  |   }
+  84  |   // Status is a single choice in a "Status:" menu; "" is All.
+  85  |   // Choosing the status already selected changes nothing and leaves the
+  86  |   // menu open over the page, so close it instead.
+  87  |   async filterByStatus(status: string) {
+  88  |     await this.statusFilterBtn.click();
+  89  |     const radio = this.page.getByTestId(`${status}-radio`);
+  90  |     if (await radio.isChecked()) {
+  91  |       await this.page.keyboard.press("Escape");
+  92  |       return;
+  93  |     }
+  94  |     await radio.check();
+  95  |   }
+  96  | 
+  97  |   async validateFilters(filters: string[]) {
+  98  |     await functionWaitedAssert(async () => {
+  99  |       const dRepList = await this.getAllListedDReps();
+  100 | 
+  101 |       for (const dRep of dRepList) {
+  102 |         if (await dRep.isVisible()) {
+  103 |           const hasFilter = await this._validateTypeFiltersInDRep(
+  104 |             dRep,
+  105 |             filters
+  106 |           );
+  107 |           const actualFilter = await dRep
+  108 |             .locator('[data-testid$="-pill"]')
+  109 |             .textContent();
+  110 |           if (!hasFilter) {
+  111 |             const errorMessage = `${actualFilter} pill does not match with any of the ${filters}`;
+  112 |             throw new Error(errorMessage);
+  113 |           }
+  114 |           expect(hasFilter).toBe(true);
+  115 |         }
+  116 |       }
+  117 |     });
+  118 |   }
+  119 | 
+  120 |   async _validateTypeFiltersInDRep(
+  121 |     dRepCard: Locator,
+  122 |     filters: string[]
+  123 |   ): Promise<boolean> {
+  124 |     const dRepType = await dRepCard
+  125 |       .locator('[data-testid$="-pill"]')
+  126 |       .textContent();
+  127 | 
+  128 |     return filters.includes(dRepType);
+  129 |   }
+  130 | 
+  131 |   async sortDRep(option: string) {}
+  132 | 
+  133 |   async getDRepsResponseFromApi(option: string): Promise<IDRep[]> {
+> 134 |     const responsePromise = this.page.waitForResponse((response) =>
+      |                                       ^ Error: page.waitForResponse: Test timeout of 270000ms exceeded.
+  135 |       response.url().includes(`&sort=${option}`)
+  136 |     );
+  137 | 
+  138 |     // The sort menu closes after each choice, so reopen it when needed.
+  139 |     const radio = this.page.getByTestId(`${option}-radio`);
+  140 |     if (!(await radio.isVisible())) {
+  141 |       await this.sortBtn.click();
+  142 |     }
+  143 |     await radio.click();
+  144 |     const response = await responsePromise;
+  145 | 
+  146 |     return (await response.json()).elements;
+  147 |   }
+  148 | 
+  149 |   async sortAndValidate(
+  150 |     option: string,
+  151 |     validationFn: (p1: IDRep, p2: IDRep) => boolean
+  152 |   ) {
+  153 |     const dRepList = await this.getDRepsResponseFromApi(option);
+  154 | 
+  155 |     // API validation
+  156 |     for (let i = 0; i <= dRepList.length - 2; i++) {
+  157 |       const isValid = validationFn(dRepList[i], dRepList[i + 1]);
+  158 |       expect(isValid).toBe(true);
+  159 |     }
+  160 | 
+  161 |     await functionWaitedAssert(
+  162 |       async () => {
+  163 |         // Frontend validation: the cards are in the API's order. Both id
+  164 |         // forms come from the same hash, so the CIP-105 id settles it.
+  165 |         const cip105DRepListFE = await this.getAllListedCIP105DRepIds();
+  166 |         const cip105DRepListApi = dRepList.map(
+  167 |           (dRep) => convertDRep(dRep.drepId, dRep.isScriptBased).cip105
+  168 |         );
+  169 |         const shown = Math.min(cip105DRepListFE.length, cip105DRepListApi.length);
+  170 |         expect(shown, `no DRep cards on sort ${option}`).toBeGreaterThan(0);
+  171 |         expect(
+  172 |           cip105DRepListFE.slice(0, shown),
+  173 |           `DRep cards out of the API's order on sort ${option}`
+  174 |         ).toEqual(cip105DRepListApi.slice(0, shown));
+  175 |       },
+  176 |       { name: `frontend sort validation of ${option}` }
+  177 |     );
+  178 |   }
+  179 |   getDRepCard(dRepId: string) {
+  180 |     return this.page.getByTestId(`${dRepId}-drep-card`);
+  181 |   }
+  182 | 
+  183 |   /**
+  184 |    * The listed DReps' CIP-105 ids, in order. A card's test id carries it
+  185 |    * (`<id>-drep-card`); the ids themselves are only in the card's menu.
+  186 |    */
+  187 |   async getAllListedCIP105DRepIds(): Promise<string[]> {
+  188 |     const dRepCards = await this.getAllListedDReps();
+  189 | 
+  190 |     return Promise.all(
+  191 |       dRepCards.map(async (dRep) =>
+  192 |         ((await dRep.getAttribute("data-testid")) ?? "").replace(
+  193 |           /-drep-card$/,
+  194 |           ""
+  195 |         )
+  196 |       )
+  197 |     );
+  198 |   }
+  199 | 
+  200 |   /** Opens a card's menu, which holds Delegate, the profile links and the copy-id items. */
+  201 |   async openDRepMenu(dRepId: string) {
+  202 |     await this.page.getByTestId(`${dRepId}-menu-button`).click();
+  203 |   }
+  204 | 
+  205 |   async getAllListedDReps() {
+  206 |     await expect(this.searchInput).toBeVisible({ timeout: 60_000 });
+  207 | 
+  208 |     await waitedLoop(async () => {
+  209 |       return (
+  210 |         (await this.page.locator('[data-testid$="-drep-card"]').count()) > 0
+  211 |       );
+  212 |     });
+  213 | 
+  214 |     return this.page.locator('[data-testid$="-drep-card"]').all();
+  215 |   }
+  216 | 
+  217 |   async verifyDRepInList(dRepId: string) {
+  218 |     await this.goto();
+  219 | 
+  220 |     await this.searchInput.fill(dRepId);
+  221 |     const isEmptyContainerVisible = await this.page
+  222 |       .getByText("No DReps found")
+  223 |       .isVisible();
+  224 | 
+  225 |     await expect(this.page.getByText("No DReps found"), {
+  226 |       message:
+  227 |         !isEmptyContainerVisible &&
+  228 |         `DRep with id ${dRepId} is found in the list`,
+  229 |     }).toBeVisible({
+  230 |       timeout: 60_000,
+  231 |     });
+  232 |   }
+  233 | }
+  234 | 
+```

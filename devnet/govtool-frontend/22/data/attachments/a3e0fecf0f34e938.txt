@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qrd6d9snne60t4w2ywyw0qddqnf6pf6evvc0ugl2t474twzrdfg7f36le0tm9cjkeg57lqy45nckdk7665jmar2hfucsfezqw0
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded claudeo metadata to bucket
+ℹ Waiting for tx completion: d0a57e3180d41300ac960321c0049397eeebe747c920ffd1fda0931b6af717bf
+✔ Tx completed

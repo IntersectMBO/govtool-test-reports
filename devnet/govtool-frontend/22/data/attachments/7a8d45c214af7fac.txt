@@ -1,0 +1,9 @@
+wallet balance 1019.819495
+wallet address addr_test1qrx3nk84nmvpd0twl4x37tlqe93eg2sh6s7hq09nzknsctxv507fmnj93yp4qumr03klyp3etpk9x9dquku4rzwle94sjjahc9
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+✔ Uploaded guardrail-script metadata to bucket
+2
+✔ Uploaded torrens metadata to bucket
+ℹ Waiting for tx completion: 1b728ad7f9fa91e4f880e3869202834c3c86d10f7b8e603ac61e5f8063defe46
+✔ Tx completed

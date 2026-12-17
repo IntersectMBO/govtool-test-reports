@@ -1,0 +1,534 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 9-governance-action-history/governance-action-history.spec.ts >> Governance action history page >> actionRecord sorting and filtering >> 9C_2A. Should sort Governance Action Type on governance action history page in disconnect state
+- Location: tests/9-governance-action-history/governance-action-history.spec.ts:33:9
+
+# Error details
+
+```
+Test timeout of 270000ms exceeded.
+```
+
+```
+Error: page.waitForResponse: Test timeout of 270000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 270000ms exceeded.
+Call log:
+  - waiting for getByTestId('oldestFirst-radio')
+    - locator resolved to <input checked type="radio" name="_r_2_" value="oldestFirst" data-testid="oldestFirst-radio" class="PrivateSwitchBase-input css-1m9pwf3"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not stable
+    - retrying click action
+    - waiting 20ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img "Cardano GovTool" [ref=e14]
+        - navigation "Main" [ref=e15]:
+          - link "Home" [ref=e16] [cursor=pointer]:
+            - /url: /
+          - link "DRep Directory" [ref=e17] [cursor=pointer]:
+            - /url: /dreps
+          - link "Governance Actions" [ref=e18] [cursor=pointer]:
+            - /url: /actions
+          - link "Governance Activity" [ref=e19] [cursor=pointer]:
+            - /url: /activity
+          - link "Guides" [ref=e20] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+        - generic [ref=e21]:
+          - button "Global Search" [ref=e22] [cursor=pointer]
+          - button [ref=e26] [cursor=pointer]
+    - main [ref=e31]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - heading "Governance actions" [level=1] [ref=e38]
+              - paragraph [ref=e39]: Explore proposals shaping Cardano. Review the details, follow voting progress and take part in decisions that move the ecosystem forward.
+            - button [ref=e40] [cursor=pointer]
+          - region "Governance action figures" [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: Total Actions
+              - generic [ref=e54]: "29"
+            - generic [ref=e55]:
+              - generic [ref=e56]: Voting Now
+              - generic [ref=e61]: "14"
+            - generic [ref=e62]:
+              - generic [ref=e63]: Expiring Soon
+              - generic [ref=e67]: "14"
+            - generic [ref=e68]:
+              - generic [ref=e69]: Enacted
+              - generic [ref=e74]: "14"
+          - navigation "Governance Actions" [ref=e76]:
+            - link "Proposed Governance Actions" [ref=e77] [cursor=pointer]:
+              - /url: /proposals
+            - link "Live Voting" [ref=e78] [cursor=pointer]:
+              - /url: /actions
+            - link "Outcomes" [ref=e79] [cursor=pointer]:
+              - /url: /actions/history
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - textbox "Search Action..." [ref=e87]
+            - 'button "Sort: Newest First" [active] [ref=e88] [cursor=pointer]':
+              - text: "Sort:"
+              - generic [ref=e89]: Newest First
+          - generic [ref=e92]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - checkbox "All statuses" [ref=e96] [cursor=pointer]
+                - checkbox "Expired" [ref=e102] [cursor=pointer]
+                - checkbox "Enacted" [ref=e113] [cursor=pointer]
+                - checkbox "Ratified" [ref=e119] [cursor=pointer]
+              - generic [ref=e126]:
+                - button "All Governance Actions 15" [pressed] [ref=e127] [cursor=pointer]:
+                  - generic [ref=e130]: All Governance Actions
+                  - generic [ref=e131]: "15"
+                - button "Info 0" [ref=e132] [cursor=pointer]:
+                  - generic [ref=e136]: Info
+                  - generic [ref=e137]: "0"
+                - button "Treasury Withdrawal 11" [ref=e138] [cursor=pointer]:
+                  - generic [ref=e146]: Treasury Withdrawal
+                  - generic [ref=e147]: "11"
+                - button "Parameter Change 1" [ref=e148] [cursor=pointer]:
+                  - generic [ref=e151]: Parameter Change
+                  - generic [ref=e152]: "1"
+                - button "Hard Fork 0" [ref=e153] [cursor=pointer]:
+                  - generic [ref=e160]: Hard Fork
+                  - generic [ref=e161]: "0"
+                - button "New Constitution 1" [ref=e162] [cursor=pointer]:
+                  - generic [ref=e167]: New Constitution
+                  - generic [ref=e168]: "1"
+                - button "New Committee 1" [ref=e169] [cursor=pointer]:
+                  - generic [ref=e176]: New Committee
+                  - generic [ref=e177]: "1"
+                - button "No Confidence 1" [ref=e178] [cursor=pointer]:
+                  - generic [ref=e184]: No Confidence
+                  - generic [ref=e185]: "1"
+            - generic [ref=e187]:
+              - generic [ref=e188]:
+                - article [ref=e189]:
+                  - generic [ref=e190]:
+                    - generic [ref=e191]:
+                      - generic [ref=e192]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e193] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1lsa2vn2yhhz8xhlylrh8je0dey3aqfn6y3mz6ezrv7v090t4u3fqqx9rl57
+                    - generic [ref=e194]: Enacted
+                  - generic [ref=e198]:
+                    - generic [ref=e199]:
+                      - generic [ref=e200]: Submitted
+                      - generic [ref=e201]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e203]:
+                      - generic [ref=e204]: Ratified
+                      - generic [ref=e205]: Dec 17, 2026 · Epoch 4
+                - article [ref=e206]:
+                  - generic [ref=e207]:
+                    - generic [ref=e208]:
+                      - generic [ref=e209]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e210] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1542qhaglr2s6c87psufx4mre6yvygjf9qwz02s09myt9dp67pw5sqr6krm6
+                    - generic [ref=e211]: Enacted
+                  - generic [ref=e215]:
+                    - generic [ref=e216]:
+                      - generic [ref=e217]: Submitted
+                      - generic [ref=e218]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e220]:
+                      - generic [ref=e221]: Ratified
+                      - generic [ref=e222]: Dec 17, 2026 · Epoch 4
+                - article [ref=e223]:
+                  - generic [ref=e224]:
+                    - generic [ref=e225]:
+                      - generic [ref=e226]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e227] [cursor=pointer]:
+                        - /url: /actions/history/gov_action19cv8w6x8mttl6w3vc9t9errztkrrklng2dvlcjgwxmag384qa7usqj7az78
+                    - generic [ref=e228]: Enacted
+                  - generic [ref=e232]:
+                    - generic [ref=e233]:
+                      - generic [ref=e234]: Submitted
+                      - generic [ref=e235]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e237]:
+                      - generic [ref=e238]: Ratified
+                      - generic [ref=e239]: Dec 17, 2026 · Epoch 4
+                - article [ref=e240]:
+                  - generic [ref=e241]:
+                    - generic [ref=e242]:
+                      - generic [ref=e243]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e244] [cursor=pointer]:
+                        - /url: /actions/history/gov_action12vxgcdrvl8c9xfadjvnzyly3y3vfmsjj5rd6kfuwsfcfvurcu65qq54sm2j
+                    - generic [ref=e245]: Enacted
+                  - generic [ref=e249]:
+                    - generic [ref=e250]:
+                      - generic [ref=e251]: Submitted
+                      - generic [ref=e252]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e254]:
+                      - generic [ref=e255]: Ratified
+                      - generic [ref=e256]: Dec 17, 2026 · Epoch 4
+                - article [ref=e257]:
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - generic [ref=e260]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e261] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1pssl0mlsswarrt4acctyw4gk63es3z09wd4vcd4y4ypjt5nju7vqq0kvpq0
+                    - generic [ref=e262]: Enacted
+                  - generic [ref=e266]:
+                    - generic [ref=e267]:
+                      - generic [ref=e268]: Submitted
+                      - generic [ref=e269]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e271]:
+                      - generic [ref=e272]: Ratified
+                      - generic [ref=e273]: Dec 17, 2026 · Epoch 4
+                - article [ref=e274]:
+                  - generic [ref=e275]:
+                    - generic [ref=e276]:
+                      - generic [ref=e277]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e278] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1vetaakp4emt2v0nunv897fh6aarh6tv8ltwu4pm09nlnt6q9lz9qqe00se3
+                    - generic [ref=e279]: Enacted
+                  - generic [ref=e283]:
+                    - generic [ref=e284]:
+                      - generic [ref=e285]: Submitted
+                      - generic [ref=e286]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e288]:
+                      - generic [ref=e289]: Ratified
+                      - generic [ref=e290]: Dec 17, 2026 · Epoch 4
+                - article [ref=e291]:
+                  - generic [ref=e292]:
+                    - generic [ref=e293]:
+                      - generic [ref=e294]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e295] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1w0v8gp74agzulgury783xvs3lgh04c0tnx5lwvmv0huhjazxvafsq83dk5x
+                    - generic [ref=e296]: Enacted
+                  - generic [ref=e300]:
+                    - generic [ref=e301]:
+                      - generic [ref=e302]: Submitted
+                      - generic [ref=e303]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e305]:
+                      - generic [ref=e306]: Ratified
+                      - generic [ref=e307]: Dec 17, 2026 · Epoch 4
+                - article [ref=e308]:
+                  - generic [ref=e309]:
+                    - generic [ref=e310]:
+                      - generic [ref=e311]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e312] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1kmk0uwd7naawrdx7mraww5wy36wnhayasfrpys92q74pyf4c56lsqxqddgk
+                    - generic [ref=e313]: Enacted
+                  - generic [ref=e317]:
+                    - generic [ref=e318]:
+                      - generic [ref=e319]: Submitted
+                      - generic [ref=e320]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e322]:
+                      - generic [ref=e323]: Ratified
+                      - generic [ref=e324]: Dec 17, 2026 · Epoch 4
+                - article [ref=e325]:
+                  - generic [ref=e326]:
+                    - generic [ref=e327]:
+                      - generic [ref=e328]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e329] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1g7hsjzn4r2uh6n2pm9urx9wm3asa3rv25kq9hchk2ll2mk5stgtqqsnyd5r
+                    - generic [ref=e330]: Enacted
+                  - generic [ref=e334]:
+                    - generic [ref=e335]:
+                      - generic [ref=e336]: Submitted
+                      - generic [ref=e337]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e339]:
+                      - generic [ref=e340]: Ratified
+                      - generic [ref=e341]: Dec 17, 2026 · Epoch 4
+                - article [ref=e342]:
+                  - generic [ref=e343]:
+                    - generic [ref=e344]:
+                      - generic [ref=e345]: Treasury Withdrawals
+                      - link "Devnet treasury proposal 20261217T050250" [ref=e346] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1v5qw4p2lnlhr87xqwtnqcac9f96z42u44v56j9uc7p6f8nu8avvqq4xwf66
+                    - generic [ref=e347]: Enacted
+                  - generic [ref=e351]:
+                    - generic [ref=e352]:
+                      - generic [ref=e353]: Submitted
+                      - generic [ref=e354]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e356]:
+                      - generic [ref=e357]: Ratified
+                      - generic [ref=e358]: Dec 17, 2026 · Epoch 4
+                - article [ref=e359]:
+                  - generic [ref=e360]:
+                    - generic [ref=e361]:
+                      - generic [ref=e362]: New Constitution
+                      - link "Devnet constitution proposal 20261217T050250" [ref=e363] [cursor=pointer]:
+                        - /url: /actions/history/gov_action18x0tm2px05qlup77nykku2an0g2ts0wv6z4zxy3nklfk5pzk7shsqzeu5z9
+                    - generic [ref=e364]: Enacted
+                  - generic [ref=e368]:
+                    - generic [ref=e369]:
+                      - generic [ref=e370]: Submitted
+                      - generic [ref=e371]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e373]:
+                      - generic [ref=e374]: Ratified
+                      - generic [ref=e375]: Dec 17, 2026 · Epoch 3
+                - article [ref=e376]:
+                  - generic [ref=e377]:
+                    - generic [ref=e378]:
+                      - generic [ref=e379]: Update Committee
+                      - link "Devnet committee proposal 20261217T050250" [ref=e380] [cursor=pointer]:
+                        - /url: /actions/history/gov_action1t02xcknlptjp4t0mkv0k8jnkagu7gy06ds56sk5scms4yu8n4qvsque6xr6
+                    - generic [ref=e381]: Enacted
+                  - generic [ref=e385]:
+                    - generic [ref=e386]:
+                      - generic [ref=e387]: Submitted
+                      - generic [ref=e388]: Dec 17, 2026 · Epoch 1
+                    - generic [ref=e390]:
+                      - generic [ref=e391]: Ratified
+                      - generic [ref=e392]: Dec 17, 2026 · Epoch 2
+              - button "Show More Actions" [ref=e394] [cursor=pointer]
+    - contentinfo [ref=e395]:
+      - generic [ref=e396]:
+        - generic [ref=e397]:
+          - img "Cardano GovTool" [ref=e398]
+          - paragraph [ref=e399]: A clearer connection to Cardano governance.
+          - generic [ref=e400]:
+            - link "Guides" [ref=e401] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e402] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e403] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e404]:
+          - paragraph [ref=e405]: © 2026 GovTool
+          - generic [ref=e406]:
+            - link "Privacy policy" [ref=e407] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e408] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e409] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e410] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  105 |   // The filters are a sidebar beside the list; phones open them with the
+  106 |   // Filters button.
+  107 |   async openFilters() {
+  108 |     if (isMobile(this.page)) {
+  109 |       await this.filterBtn.click();
+  110 |     }
+  111 |   }
+  112 | 
+  113 |   async filterProposalByNames(names: string[]) {
+  114 |     await this.clickCheckboxByNames(names);
+  115 |   }
+  116 | 
+  117 |   async unFilterProposalByNames(names: string[]) {
+  118 |     await this.clickCheckboxByNames(names);
+  119 |   }
+  120 | 
+  121 |   async applyAndValidateFilters(
+  122 |     filters: string[],
+  123 |     validateFunction: (proposalCard: any, filters: string[]) => Promise<boolean>
+  124 |   ) {
+  125 |     await this.page.waitForTimeout(4_000); // wait for the proposals to load
+  126 |     // single filter
+  127 |     for (const filter of filters) {
+  128 |       await this.filterProposalByNames([filter]);
+  129 |       await this.validateFilters([filter], validateFunction);
+  130 |       await this.unFilterProposalByNames([filter]);
+  131 |     }
+  132 | 
+  133 |     // multiple filter
+  134 |     const multipleFilters = [...filters];
+  135 |     while (multipleFilters.length > 1) {
+  136 |       await this.filterProposalByNames(multipleFilters);
+  137 |       await this.validateFilters(multipleFilters, validateFunction);
+  138 |       await this.unFilterProposalByNames(multipleFilters);
+  139 |       multipleFilters.pop();
+  140 |     }
+  141 |   }
+  142 | 
+  143 |   async validateFilters(
+  144 |     filters: string[],
+  145 |     validateFunction: (proposalCard: any, filters: string[]) => Promise<boolean>
+  146 |   ) {
+  147 |     await functionWaitedAssert(
+  148 |       async () => {
+  149 |         const proposalCards = await this.getAllGovernanceActionHistory();
+  150 |         for (const proposalCard of proposalCards) {
+  151 |           if (await proposalCard.isVisible()) {
+  152 |             const type = await proposalCard
+  153 |               .locator('[data-testid$="-type"]')
+  154 |               .textContent({ timeout: CARD_READ_TIMEOUT });
+  155 |             const actionRecordType = type.replace(/^.*Type/, "");
+  156 |             const hasFilter = await validateFunction(proposalCard, filters);
+  157 |             if (!hasFilter) {
+  158 |               const errorMessage = `An actionRecord type ${actionRecordType} does not contain on ${filters}`;
+  159 |               throw errorMessage;
+  160 |             }
+  161 |             expect(hasFilter).toBe(true);
+  162 |           }
+  163 |         }
+  164 |       },
+  165 |       {
+  166 |         name: "validateFilters",
+  167 |       }
+  168 |     );
+  169 |   }
+  170 | 
+  171 |   getSortType(sortOption: string) {
+  172 |     let sortType = sortOption;
+  173 |     if (sortOption === "Highest amount of yes votes") {
+  174 |       sortType = "Highest yes votes";
+  175 |     }
+  176 |     return toCamelCase(sortType);
+  177 |   }
+  178 | 
+  179 |   // Sort options keep their camelCase key: newestFirst-radio.
+  180 |   getSortTestId(sortOption: string) {
+  181 |     return `${this.getSortType(sortOption)}-radio`;
+  182 |   }
+  183 | 
+  184 |   async sortAndValidate(
+  185 |     sortOption: string,
+  186 |     validationFn: (p1: actionRecordProposal, p2: actionRecordProposal) => boolean,
+  187 |     filterKey?: string
+  188 |   ) {
+  189 |     const sortType = this.getSortType(sortOption);
+  190 |     const responsePromise = this.page.waitForResponse((response) =>
+  191 |       response
+  192 |         .url()
+  193 |         .includes(
+  194 |           filterKey
+  195 |             ? `&filters=${filterKey}&sort=${sortType}`
+  196 |             : `&sort=${sortType}`
+  197 |         )
+  198 |     );
+  199 | 
+  200 |     // The sort menu closes after each choice, so reopen it when needed.
+  201 |     const radio = this.page.getByTestId(this.getSortTestId(sortOption));
+  202 |     if (!(await radio.isVisible())) {
+  203 |       await this.sortBtn.click();
+  204 |     }
+> 205 |     await radio.click();
+      |                 ^ Error: locator.click: Test timeout of 270000ms exceeded.
+  206 | 
+  207 |     const response = await responsePromise;
+  208 |     const actionRecordProposalList: actionRecordProposal[] = await response.json();
+  209 | 
+  210 |     // API validation
+  211 |     if (actionRecordProposalList.length <= 1) return;
+  212 | 
+  213 |     for (let i = 0; i <= actionRecordProposalList.length - 2; i++) {
+  214 |       const isValid = validationFn(
+  215 |         actionRecordProposalList[i],
+  216 |         actionRecordProposalList[i + 1]
+  217 |       );
+  218 |       expect(isValid).toBe(true);
+  219 |     }
+  220 | 
+  221 |     await expect(
+  222 |       this.page.getByRole("progressbar").getByRole("img")
+  223 |     ).toBeHidden({ timeout: 20_000 });
+  224 | 
+  225 |     await functionWaitedAssert(
+  226 |       async () => {
+  227 |         const actionRecordCards = await this.getAllGovernanceActionHistory();
+  228 |         for (const [index, actionRecordCard] of actionRecordCards.entries()) {
+  229 |           const actionRecordProposalFromAPI = actionRecordProposalList[index];
+  230 |           const proposalTypeFromUI = await actionRecordCard
+  231 |             .locator('[data-testid$="-type"]')
+  232 |             .textContent({ timeout: CARD_READ_TIMEOUT });
+  233 |           const proposalTypeFromApi = actionRecordType[actionRecordProposalFromAPI.type];
+  234 | 
+  235 |           const cip105IdFromUI = await this._cardCIP105Id(actionRecordCard);
+  236 |           const cip105IdFromApi = `${actionRecordProposalFromAPI.tx_hash}#${actionRecordProposalFromAPI.index}`;
+  237 | 
+  238 |           expect(proposalTypeFromUI.replace(/^.*Type/, "")).toContain(
+  239 |             proposalTypeFromApi
+  240 |           );
+  241 | 
+  242 |           expect(cip105IdFromUI).toEqual(cip105IdFromApi);
+  243 |         }
+  244 |       },
+  245 |       {
+  246 |         name: `frontend sort validation of ${sortOption} and filter ${filterKey}`,
+  247 |       }
+  248 |     );
+  249 |   }
+  250 | 
+  251 |   async _validateFiltersInGovernanceActionHistoryCard(
+  252 |     proposalCard: Locator,
+  253 |     filters: string[]
+  254 |   ): Promise<boolean> {
+  255 |     const type = await proposalCard
+  256 |       .locator('[data-testid$="-type"]')
+  257 |       .textContent({ timeout: CARD_READ_TIMEOUT });
+  258 |     const actionRecordType = type.replace(/^.*Type/, "");
+  259 |     return filters.includes(actionRecordType);
+  260 |   }
+  261 | 
+  262 |   async _validateStatusFiltersInGovernanceActionHistoryCard(
+  263 |     proposalCard: Locator,
+  264 |     filters: string[]
+  265 |   ): Promise<boolean> {
+  266 |     const status = await proposalCard
+  267 |       .locator('[data-testid$="-status"]')
+  268 |       .textContent({ timeout: CARD_READ_TIMEOUT });
+  269 |     const actionRecordStatus = actionRecordStatusType.filter((statusType) => {
+  270 |       if (statusType === "Live") {
+  271 |         return "In Progress";
+  272 |       }
+  273 |       return status.includes(statusType);
+  274 |     });
+  275 |     return actionRecordStatus.some((status) => filters.includes(status));
+  276 |   }
+  277 | 
+  278 |   async shouldAccessPage(isLoggedIn = false) {
+  279 |     await this.page.goto("/");
+  280 | 
+  281 |     // Governance Actions is one nav item (governance-actions-link once
+  282 |     // connected); Outcomes is a tab on its page with the old dropdown id.
+  283 |     if (isMobile(this.page)) {
+  284 |       await this.page.getByTestId("open-drawer-button").click();
+  285 |     }
+  286 |     await this.page
+  287 |       .getByTestId(isLoggedIn ? "governance-actions-link" : "governance-actions")
+  288 |       .click();
+  289 |     await this.page
+  290 |       .getByTestId("governance-actions-governance-actions-link")
+  291 |       .click();
+  292 | 
+  293 |     await expect(this.page).toHaveURL(/\/actions\/history(\?|$)/);
+  294 |     await expect(
+  295 |       this.page.getByTestId("governance-actions-governance-actions-link")
+  296 |     ).toHaveAttribute("aria-current", "page");
+  297 |     await expect(
+  298 |       this.page.getByRole("heading", { name: "Governance actions", exact: true })
+  299 |     ).toBeVisible();
+  300 |   }
+  301 | 
+  302 |   async filterGovernanceActionHistory() {
+  303 |     await this.openFilters();
+  304 |     const filterOptionNames = Object.values(actionRecordType);
+  305 | 
+```

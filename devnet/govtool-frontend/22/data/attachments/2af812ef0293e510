@@ -1,0 +1,605 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 4-proposal-visibility/proposalVisibility.dRep.spec.ts >> Check vote count >> 4G. Should display correct vote counts on governance details page for DRep
+- Location: tests/4-proposal-visibility/proposalVisibility.dRep.spec.ts:122:7
+
+# Error details
+
+```
+Error: expect(locator).toHaveText(expected) failed
+
+Locator: getByTestId('submitted-votes-dReps-yes')
+Expected: "₳ 1.00k"
+Error: strict mode violation: getByTestId('submitted-votes-dReps-yes') resolved to 2 elements:
+    1) <p data-testid="submitted-votes-dReps-yes" class="MuiTypography-root MuiTypography-body1 css-6gb306">₳ 1.00k</p> aka getByTestId('governance-action-details-card').getByTestId('submitted-votes-dReps-yes')
+    2) <p data-testid="submitted-votes-dReps-yes" class="MuiTypography-root MuiTypography-body1 css-6gb306">₳ 1.00k</p> aka getByTestId('submitted-votes-modal').getByTestId('submitted-votes-dReps-yes')
+
+Call log:
+  - Expect "toHaveText" with timeout 5000ms
+  - waiting for getByTestId('submitted-votes-dReps-yes')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /dashboard
+          - img "Cardano GovTool" [ref=e14]
+        - navigation "Main" [ref=e15]:
+          - link "Home" [ref=e16] [cursor=pointer]:
+            - /url: /dashboard
+          - link "DRep Directory" [ref=e17] [cursor=pointer]:
+            - /url: /dreps
+          - link "Governance Actions" [ref=e18] [cursor=pointer]:
+            - /url: /actions
+          - link "Governance Activity" [ref=e19] [cursor=pointer]:
+            - /url: /activity
+          - link "Guides" [ref=e20] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+        - generic [ref=e21]:
+          - button "Global Search" [ref=e22] [cursor=pointer]
+          - button "stake_t…7np" [ref=e26] [cursor=pointer]
+          - button "Notifications, 14 unread" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: "14"
+          - button "Your governance profile" [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: A
+    - main [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - heading "Governance actions" [level=1] [ref=e46]
+              - paragraph [ref=e47]: Explore proposals shaping Cardano. Review the details, follow voting progress and take part in decisions that move the ecosystem forward.
+            - button [ref=e48] [cursor=pointer]
+          - region "Governance action figures" [ref=e54]:
+            - generic [ref=e55]:
+              - generic [ref=e56]: Total Actions
+              - generic [ref=e62]: "29"
+            - generic [ref=e63]:
+              - generic [ref=e64]: Voting Now
+              - generic [ref=e69]: "14"
+            - generic [ref=e70]:
+              - generic [ref=e71]: Expiring Soon
+              - generic [ref=e75]: "14"
+            - generic [ref=e76]:
+              - generic [ref=e77]: Enacted
+              - generic [ref=e82]: "14"
+          - navigation "Governance Actions" [ref=e84]:
+            - link "Proposed Governance Actions" [ref=e85] [cursor=pointer]:
+              - /url: /proposals
+            - link "Live Voting" [ref=e86] [cursor=pointer]:
+              - /url: /actions
+            - link "Outcomes" [ref=e87] [cursor=pointer]:
+              - /url: /actions/history
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - textbox "Search Governance Actions" [ref=e95]
+            - 'button "Sort: Default" [ref=e96] [cursor=pointer]':
+              - text: "Sort:"
+              - generic [ref=e97]: Default
+          - generic [ref=e100]:
+            - generic [ref=e102]:
+              - heading "Action type" [level=2] [ref=e103]
+              - button "All Governance Actions" [pressed] [ref=e104] [cursor=pointer]
+              - button "Info Action" [ref=e108] [cursor=pointer]
+              - button "Treasury Withdrawal" [ref=e113] [cursor=pointer]
+              - button "Protocol Parameter Change" [ref=e122] [cursor=pointer]
+              - button "Hard Fork" [ref=e126] [cursor=pointer]
+              - button "Update to the Constitution" [ref=e134] [cursor=pointer]
+              - button "New Committee" [ref=e140] [cursor=pointer]
+              - button "No Confidence" [ref=e148] [cursor=pointer]
+            - generic [ref=e156]:
+              - tablist "Live Voting" [ref=e157]:
+                - tab "To vote" [selected] [ref=e158] [cursor=pointer]
+                - tab "Voted on by me" [ref=e159] [cursor=pointer]
+              - tabpanel "To vote" [ref=e160]:
+                - generic [ref=e161]:
+                  - article [ref=e162]:
+                    - generic [ref=e163]:
+                      - generic [ref=e164]:
+                        - generic [ref=e165]: Active
+                        - generic [ref=e167]: Hard Fork
+                        - generic [ref=e168]: 1d 23h left
+                      - link [ref=e172] [cursor=pointer]:
+                        - /url: /actions/gov_action16zjhuvvq6sfsptykqvsuqpynjlhwhe68eys0l50a5zf3k6hhz7lsqa388sg
+                        - heading "Terga neque acsi angulus aptus vulnus." [level=3] [ref=e174]
+                      - generic [ref=e176]:
+                        - generic [ref=e177]:
+                          - generic [ref=e178]: Submitted
+                          - generic [ref=e179]: 19 minutes ago
+                        - generic [ref=e181]:
+                          - generic [ref=e182]: Expires
+                          - generic [ref=e183]:
+                            - text: Epoch 2892
+                            - generic [ref=e184]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:13" [ref=e185]
+                    - generic [ref=e188]:
+                      - generic [ref=e189]:
+                        - generic [ref=e191]: DRep
+                        - generic [ref=e192]: —
+                      - generic [ref=e193]:
+                        - generic [ref=e195]: SPO
+                        - generic [ref=e196]: —
+                      - generic [ref=e197]:
+                        - generic [ref=e199]: CC
+                        - generic [ref=e200]: —
+                  - article [ref=e201]:
+                    - generic [ref=e202]:
+                      - generic [ref=e203]:
+                        - generic [ref=e204]: Active
+                        - generic [ref=e206]: Update to the Constitution
+                        - generic [ref=e207]: 1d 23h left
+                      - link [ref=e211] [cursor=pointer]:
+                        - /url: /actions/gov_action1rdeg44lel2g7f7yquwrfyq5rfs7gd5g00w8xqwkxre0cqc77lerqqplcpwt
+                        - heading "Vulnus victus asperiores aetas textus optio." [level=3] [ref=e213]
+                      - generic [ref=e215]:
+                        - generic [ref=e216]:
+                          - generic [ref=e217]: Submitted
+                          - generic [ref=e218]: 19 minutes ago
+                        - generic [ref=e220]:
+                          - generic [ref=e221]: Expires
+                          - generic [ref=e222]:
+                            - text: Epoch 2892
+                            - generic [ref=e223]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:13" [ref=e224]
+                    - generic [ref=e227]:
+                      - generic [ref=e228]:
+                        - generic [ref=e230]: DRep
+                        - generic [ref=e231]: —
+                      - generic [ref=e232]:
+                        - generic [ref=e234]: SPO
+                        - generic [ref=e235]: —
+                      - generic [ref=e236]:
+                        - generic [ref=e238]: CC
+                        - generic [ref=e239]: —
+                  - article [ref=e240]:
+                    - generic [ref=e241]:
+                      - generic [ref=e242]:
+                        - generic [ref=e243]: Active
+                        - generic [ref=e245]: No Confidence
+                        - generic [ref=e246]: 1d 23h left
+                      - link [ref=e250] [cursor=pointer]:
+                        - /url: /actions/gov_action1hh8nr5sr2qssn6p06hlp5mes6nrkamts67ucv8ak2f28mfx3ykeqqmmsajl
+                        - heading "Eaque copia demens aequitas balbus tricesimus." [level=3] [ref=e252]
+                      - generic [ref=e254]:
+                        - generic [ref=e255]:
+                          - generic [ref=e256]: Submitted
+                          - generic [ref=e257]: 19 minutes ago
+                        - generic [ref=e259]:
+                          - generic [ref=e260]: Expires
+                          - generic [ref=e261]:
+                            - text: Epoch 2891
+                            - generic [ref=e262]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:12" [ref=e263]
+                    - generic [ref=e266]:
+                      - generic [ref=e267]:
+                        - generic [ref=e269]: DRep
+                        - generic [ref=e270]: —
+                      - generic [ref=e271]:
+                        - generic [ref=e273]: SPO
+                        - generic [ref=e274]: —
+                      - generic [ref=e275]:
+                        - generic [ref=e277]: CC
+                        - generic [ref=e278]: —
+                  - article [ref=e279]:
+                    - generic [ref=e280]:
+                      - generic [ref=e281]:
+                        - generic [ref=e282]: Active
+                        - generic [ref=e284]: Treasury Withdrawal
+                        - generic [ref=e285]: 1d 23h left
+                      - link [ref=e289] [cursor=pointer]:
+                        - /url: /actions/gov_action1fs6f2thvgn0xn9xm57uz50zx5pg7cptayh6wcmrav4dl5cw5zceqqar0mre
+                        - heading "Vicinus undique aurum cogito cruciamentum trado." [level=3] [ref=e291]
+                      - generic [ref=e293]:
+                        - generic [ref=e294]:
+                          - generic [ref=e295]: Submitted
+                          - generic [ref=e296]: 19 minutes ago
+                        - generic [ref=e298]:
+                          - generic [ref=e299]: Expires
+                          - generic [ref=e300]:
+                            - text: Epoch 2891
+                            - generic [ref=e301]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:12" [ref=e302]
+                    - generic [ref=e305]:
+                      - generic [ref=e306]:
+                        - generic [ref=e308]: DRep
+                        - generic [ref=e309]: —
+                      - generic [ref=e310]:
+                        - generic [ref=e312]: SPO
+                        - generic [ref=e313]: —
+                      - generic [ref=e314]:
+                        - generic [ref=e316]: CC
+                        - generic [ref=e317]: —
+                  - article [ref=e318]:
+                    - generic [ref=e319]:
+                      - generic [ref=e320]:
+                        - generic [ref=e321]: Active
+                        - generic [ref=e323]: Info Action
+                        - generic [ref=e324]: 1d 23h left
+                      - link [ref=e328] [cursor=pointer]:
+                        - /url: /actions/gov_action1wffrl368w5pl9csec0sxrsvem8xz2p772pvlngmd53pukh3xxfxqq8z2pq5
+                        - heading "Derelinquo subvenio tero timidus cumque ultio." [level=3] [ref=e330]
+                      - generic [ref=e332]:
+                        - generic [ref=e333]:
+                          - generic [ref=e334]: Submitted
+                          - generic [ref=e335]: 19 minutes ago
+                        - generic [ref=e337]:
+                          - generic [ref=e338]: Expires
+                          - generic [ref=e339]:
+                            - text: Epoch 2891
+                            - generic [ref=e340]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:12" [ref=e341]
+                    - generic [ref=e344]:
+                      - generic [ref=e345]:
+                        - generic [ref=e347]: DRep
+                        - generic [ref=e348]: —
+                      - generic [ref=e349]:
+                        - generic [ref=e351]: SPO
+                        - generic [ref=e352]: —
+                      - generic [ref=e353]:
+                        - generic [ref=e355]: CC
+                        - generic [ref=e356]: —
+                  - article [ref=e357]:
+                    - generic [ref=e358]:
+                      - generic [ref=e359]:
+                        - generic [ref=e360]: Active
+                        - generic [ref=e362]: Update to the Constitution
+                        - generic [ref=e363]: 1d 23h left
+                      - link [ref=e367] [cursor=pointer]:
+                        - /url: /actions/gov_action1uz737j7qqjljjucjahejkahc6mdhchmhy9fd88rvjfzetchtq4wsqklz5yt
+                        - heading "Devnet constitution proposal 20261217T050706" [level=3] [ref=e369]
+                      - generic [ref=e371]:
+                        - generic [ref=e372]:
+                          - generic [ref=e373]: Submitted
+                          - generic [ref=e374]: 24 minutes ago
+                        - generic [ref=e376]:
+                          - generic [ref=e377]: Expires
+                          - generic [ref=e378]:
+                            - text: Epoch 2886
+                            - generic [ref=e379]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:07" [ref=e380]
+                    - generic [ref=e383]:
+                      - generic [ref=e384]:
+                        - generic [ref=e386]: DRep
+                        - generic [ref=e387]: —
+                      - generic [ref=e388]:
+                        - generic [ref=e390]: SPO
+                        - generic [ref=e391]: —
+                      - generic [ref=e392]:
+                        - generic [ref=e394]: CC
+                        - generic [ref=e395]: —
+                  - article [ref=e396]:
+                    - generic [ref=e397]:
+                      - generic [ref=e398]:
+                        - generic [ref=e399]: Active
+                        - generic [ref=e401]: New Committee
+                        - generic [ref=e402]: 1d 23h left
+                      - link [ref=e406] [cursor=pointer]:
+                        - /url: /actions/gov_action1eqlhuq527s85vg0gepsh48qt7zaudm6ueva2aljr0afsy4x4x5msqg2uks4
+                        - heading "Devnet committee proposal 20261217T050706" [level=3] [ref=e408]
+                      - generic [ref=e410]:
+                        - generic [ref=e411]:
+                          - generic [ref=e412]: Submitted
+                          - generic [ref=e413]: 24 minutes ago
+                        - generic [ref=e415]:
+                          - generic [ref=e416]: Expires
+                          - generic [ref=e417]:
+                            - text: Epoch 2886
+                            - generic [ref=e418]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:07" [ref=e419]
+                    - generic [ref=e422]:
+                      - generic [ref=e423]:
+                        - generic [ref=e425]: DRep
+                        - generic [ref=e426]: —
+                      - generic [ref=e427]:
+                        - generic [ref=e429]: SPO
+                        - generic [ref=e430]: —
+                      - generic [ref=e431]:
+                        - generic [ref=e433]: CC
+                        - generic [ref=e434]: —
+                  - article [ref=e435]:
+                    - generic [ref=e436]:
+                      - generic [ref=e437]:
+                        - generic [ref=e438]: Active
+                        - generic [ref=e440]: No Confidence
+                        - generic [ref=e441]: 1d 23h left
+                      - link [ref=e445] [cursor=pointer]:
+                        - /url: /actions/gov_action1vq2yk2r724kfvem4mvmer3wkek0l7a4tsc0jplx08zev09nqhwpsqu76uzm
+                        - heading "Devnet no-confidence proposal 20261217T050706" [level=3] [ref=e447]
+                      - generic [ref=e449]:
+                        - generic [ref=e450]:
+                          - generic [ref=e451]: Submitted
+                          - generic [ref=e452]: 24 minutes ago
+                        - generic [ref=e454]:
+                          - generic [ref=e455]: Expires
+                          - generic [ref=e456]:
+                            - text: Epoch 2886
+                            - generic [ref=e457]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:07" [ref=e458]
+                    - generic [ref=e461]:
+                      - generic [ref=e462]:
+                        - generic [ref=e464]: DRep
+                        - generic [ref=e465]: —
+                      - generic [ref=e466]:
+                        - generic [ref=e468]: SPO
+                        - generic [ref=e469]: —
+                      - generic [ref=e470]:
+                        - generic [ref=e472]: CC
+                        - generic [ref=e473]: —
+                  - article [ref=e474]:
+                    - generic [ref=e475]:
+                      - generic [ref=e476]:
+                        - generic [ref=e477]: Active
+                        - generic [ref=e479]: Hard Fork
+                        - generic [ref=e480]: 1d 23h left
+                      - link [ref=e484] [cursor=pointer]:
+                        - /url: /actions/gov_action1h2zp2cms7z804xe9xf2mldnk5pmjdgcvuqqw99ezk7nsdcp2ly3sq8ahqxz
+                        - heading "Devnet hardfork proposal 20261217T050706" [level=3] [ref=e486]
+                      - generic [ref=e488]:
+                        - generic [ref=e489]:
+                          - generic [ref=e490]: Submitted
+                          - generic [ref=e491]: 24 minutes ago
+                        - generic [ref=e493]:
+                          - generic [ref=e494]: Expires
+                          - generic [ref=e495]:
+                            - text: Epoch 2886
+                            - generic [ref=e496]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:07" [ref=e497]
+                    - generic [ref=e500]:
+                      - generic [ref=e501]:
+                        - generic [ref=e503]: DRep
+                        - generic [ref=e504]: —
+                      - generic [ref=e505]:
+                        - generic [ref=e507]: SPO
+                        - generic [ref=e508]: —
+                      - generic [ref=e509]:
+                        - generic [ref=e511]: CC
+                        - generic [ref=e512]: —
+                  - article [ref=e513]:
+                    - generic [ref=e514]:
+                      - generic [ref=e515]:
+                        - generic [ref=e516]: Active
+                        - generic [ref=e518]: Protocol Parameter Change
+                        - generic [ref=e519]: 1d 23h left
+                      - link [ref=e523] [cursor=pointer]:
+                        - /url: /actions/gov_action1mdaq5tss2tcjfcnyhp0sumjcnvj5k3m96v737e45pfmm9qxa74kqqkzycm5
+                        - heading "Devnet parameter proposal 20261217T050706" [level=3] [ref=e525]
+                      - generic [ref=e527]:
+                        - generic [ref=e528]:
+                          - generic [ref=e529]: Submitted
+                          - generic [ref=e530]: 24 minutes ago
+                        - generic [ref=e532]:
+                          - generic [ref=e533]: Expires
+                          - generic [ref=e534]:
+                            - text: Epoch 2886
+                            - generic [ref=e535]: (1d 23h left)
+                            - generic "19th Dec 2026, 05:07" [ref=e536]
+                    - generic [ref=e539]:
+                      - generic [ref=e540]:
+                        - generic [ref=e542]: DRep
+                        - generic [ref=e543]: —
+                      - generic [ref=e544]:
+                        - generic [ref=e546]: SPO
+                        - generic [ref=e547]: —
+                      - generic [ref=e548]:
+                        - generic [ref=e550]: CC
+                        - generic [ref=e551]: —
+                  - navigation "Pagination" [ref=e552]:
+                    - paragraph [ref=e554]: Showing 1–10 of 14 results
+                    - generic [ref=e555]:
+                      - button "Previous" [disabled]:
+                        - generic: ←
+                        - text: Previous
+                      - button "1" [ref=e556] [cursor=pointer]
+                      - button "2" [ref=e557] [cursor=pointer]
+                      - button "Next" [ref=e558] [cursor=pointer]:
+                        - text: Next
+                        - generic [ref=e559]: →
+    - contentinfo [ref=e560]:
+      - generic [ref=e561]:
+        - generic [ref=e562]:
+          - img "Cardano GovTool" [ref=e563]
+          - paragraph [ref=e564]: A clearer connection to Cardano governance.
+          - generic [ref=e565]:
+            - link "Guides" [ref=e566] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e567] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e568] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e569]:
+          - paragraph [ref=e570]: © 2026 GovTool
+          - generic [ref=e571]:
+            - link "Privacy policy" [ref=e572] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e573] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e574] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e575] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  80  |       await govActionDetailsPage.contextInput.fill(faker.lorem.sentence(200));
+  81  |       await govActionDetailsPage.confirmModalBtn.click();
+  82  |       await govActionDetailsPage.downloadAndStoreYourselfOptionBtn.click();
+  83  |       await page.getByRole("checkbox").click();
+  84  |       await govActionDetailsPage.confirmModalBtn.click();
+  85  |     });
+  86  | 
+  87  |     test("4N. Should accept valid metadata anchor on vote context", async ({
+  88  |       page,
+  89  |     }) => {
+  90  |       for (let i = 0; i < 100; i++) {
+  91  |         await govActionDetailsPage.metadataUrlInput.fill(mockValid.url());
+  92  |         await expect(page.getByTestId("invalid-url-error")).toBeHidden();
+  93  |       }
+  94  |     });
+  95  | 
+  96  |     test("4O. Should reject invalid metadata anchor on vote context", async ({
+  97  |       page,
+  98  |     }) => {
+  99  |       for (let i = 0; i < 100; i++) {
+  100 |         const invalidUrl = mockInvalid.url(false);
+  101 |         await govActionDetailsPage.metadataUrlInput.fill(invalidUrl);
+  102 |         if (invalidUrl.length <= 128) {
+  103 |           await expect(page.getByTestId("invalid-url-error")).toBeVisible();
+  104 |         } else {
+  105 |           await expect(
+  106 |             page.getByTestId("url-must-be-less-than-128-bytes-error")
+  107 |           ).toBeVisible();
+  108 |         }
+  109 |       }
+  110 |     });
+  111 |   });
+  112 | });
+  113 | 
+  114 | test.describe("Check vote count", () => {
+  115 |   test.use({ walletName: "dRep01" });
+  116 | 
+  117 |   test.beforeAll(async () => {
+  118 |     test.setTimeout(2 * environments.txTimeOut);
+  119 |     await sharedDRep("dRep01");
+  120 |   });
+  121 | 
+  122 |   test("4G. Should display correct vote counts on governance details page for DRep", async ({
+  123 |     page,
+  124 |     browser,
+  125 |     wallet,
+  126 |   }) => {
+  127 |     const voteWhiteListOption = (await isBootStrapingPhase())
+  128 |       ? { InfoAction: "InfoAction" }
+  129 |       : GovernanceActionType;
+  130 |     const responsePromise = page.waitForResponse("**/proposal/list?**");
+  131 | 
+  132 |     const governanceActionsPage = new GovernanceActionsPage(page);
+  133 |     await governanceActionsPage.goto();
+  134 | 
+  135 |     const response = await responsePromise;
+  136 |     const allowedTypes = Object.values(voteWhiteListOption);
+  137 |     const proposals: IProposal[] = (await response.json()).elements.filter(
+  138 |       (proposal: IProposal) => allowedTypes.includes(proposal.type)
+  139 |     );
+  140 | 
+  141 |     const uniqueProposalTypes = Array.from(
+  142 |       new Map(proposals.map((proposal) => [proposal.type, proposal])).values()
+  143 |     );
+  144 | 
+  145 |     expect(proposals.length, "No proposals found!").toBeGreaterThan(0);
+  146 | 
+  147 |     await Promise.all(
+  148 |       uniqueProposalTypes.map(async (proposalToCheck) => {
+  149 |         const dRepPage = await createNewPageWithWallet(browser, {
+  150 |           wallet: wallet!,
+  151 |         });
+  152 | 
+  153 |         const totalStakeResponsePromise = dRepPage.waitForResponse((response) =>
+  154 |           response.url().includes(`network/total-stake`)
+  155 |         );
+  156 |         // The totals the page renders: stake moves every epoch, which on a
+  157 |         // devnet is a minute, so the list read earlier can be a boundary behind.
+  158 |         // The page keeps the first answer's totals; the read it repeats once
+  159 |         // the wallet's DRep id is known only adds the DRep's vote.
+  160 |         const shownProposalPromise = dRepPage.waitForResponse((response) =>
+  161 |           response.url().includes("/proposal/get/")
+  162 |         );
+  163 |         const govActionDetailsPage = new GovernanceActionDetailsPage(dRepPage);
+  164 |         await govActionDetailsPage.goto(
+  165 |           `${proposalToCheck.txHash}#${proposalToCheck.index}`
+  166 |         );
+  167 |         const shown: IProposal = (await (await shownProposalPromise).json())
+  168 |           .proposal;
+  169 | 
+  170 |         await govActionDetailsPage.showVotesBtn.click();
+  171 | 
+  172 |         const dRepTotalAbstainVote =
+  173 |           await govActionDetailsPage.getDRepTotalAbstainVoted(
+  174 |             shown,
+  175 |             totalStakeResponsePromise
+  176 |           );
+  177 | 
+  178 |         // check dRep votes
+  179 |         if (await areDRepVoteTotalsDisplayed(shown)) {
+> 180 |           await expect(govActionDetailsPage.dRepYesVotes).toHaveText(
+      |                                                           ^ Error: expect(locator).toHaveText(expected) failed
+  181 |             `₳ ${correctVoteAdaFormat(shown.dRepYesVotes)}`
+  182 |           );
+  183 |           await expect(govActionDetailsPage.dRepAbstainVotes).toHaveText(
+  184 |             `₳ ${correctVoteAdaFormat(dRepTotalAbstainVote)}`
+  185 |           );
+  186 |           await expect(govActionDetailsPage.dRepNoVotes).toHaveText(
+  187 |             `₳ ${correctVoteAdaFormat(shown.dRepNoVotes)}`
+  188 |           );
+  189 |         }
+  190 | 
+  191 |         // check sPos votes
+  192 |         if (await areSPOVoteTotalsDisplayed(shown)) {
+  193 |           await expect(govActionDetailsPage.sPosYesVotes).toHaveText(
+  194 |             `₳ ${correctVoteAdaFormat(shown.poolYesVotes)}`
+  195 |           );
+  196 |           await expect(govActionDetailsPage.sPosAbstainVotes).toHaveText(
+  197 |             `₳ ${correctVoteAdaFormat(shown.poolAbstainVotes)}`
+  198 |           );
+  199 |           await expect(govActionDetailsPage.sPosNoVotes).toHaveText(
+  200 |             `₳ ${correctVoteAdaFormat(shown.poolNoVotes)}`
+  201 |           );
+  202 |         }
+  203 | 
+  204 |         // check ccCommittee votes
+  205 |         if (areCCVoteTotalsDisplayed(shown)) {
+  206 |           await expect(govActionDetailsPage.ccCommitteeYesVotes).toHaveText(
+  207 |             `${shown.ccYesVotes}`
+  208 |           );
+  209 |           await expect(govActionDetailsPage.ccCommitteeAbstainVotes).toHaveText(
+  210 |             `${shown.ccAbstainVotes}`
+  211 |           );
+  212 |           await expect(govActionDetailsPage.ccCommitteeNoVotes).toHaveText(
+  213 |             `${shown.ccNoVotes}`
+  214 |           );
+  215 |         }
+  216 |       })
+  217 |     );
+  218 |   });
+  219 | });
+  220 | 
+  221 | test("4F. Should Disable DRep functionality upon wallet disconnection on governance actions page", async ({
+  222 |   browser,
+  223 | }, testInfo) => {
+  224 |   test.setTimeout(testInfo.timeout + 2 * environments.txTimeOut);
+  225 | 
+  226 |   const wallet = await registeredDRepWallet("4F:dRep");
+  227 | 
+  228 |   const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  229 | 
+  230 |   const governanceActionsPage = new GovernanceActionsPage(dRepPage);
+  231 |   await governanceActionsPage.goto();
+  232 | 
+  233 |   await new LoginPage(dRepPage).logout();
+  234 | 
+  235 |   await expect(dRepPage).toHaveURL("/actions");
+  236 | 
+  237 |   const govActionDetailsPage = await governanceActionsPage.viewFirstProposal();
+  238 |   await expect(govActionDetailsPage.voteBtn).not.toBeVisible();
+  239 | });
+  240 | 
+```
