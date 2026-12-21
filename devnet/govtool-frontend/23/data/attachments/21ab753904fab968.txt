@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qq62jnsp5geey0c9shgxn8h70uz3hpj33xlcjlf4gwp96jtpdcr4tjxwjvc6avdkzcsxyeup8tdcy8qeu2vwp4fjz2ws3eydpx
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded eveniet metadata to bucket
+ℹ Waiting for tx completion: f0d3b8a3819ee0daff624e098214daaad4a576cec2b49a97c27d5f56c40896f5
+✔ Tx completed

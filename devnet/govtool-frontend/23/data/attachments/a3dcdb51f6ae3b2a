@@ -1,0 +1,229 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 9-governance-action-history/governance-action-history.loggedin.spec.ts >> Governance action history page >> actionRecord sorting and filtering >> 9C_1B. Should filter Governance Action Type on governance actions page
+- Location: tests/9-governance-action-history/governance-action-history.loggedin.spec.ts:27:9
+
+# Error details
+
+```
+Error: An actionRecord type New Constitution does not contain on Ratified
+
+expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /dashboard
+          - img "Cardano GovTool" [ref=e14]
+        - navigation "Main" [ref=e15]:
+          - link "Home" [ref=e16] [cursor=pointer]:
+            - /url: /dashboard
+          - link "DRep Directory" [ref=e17] [cursor=pointer]:
+            - /url: /dreps
+          - link "Governance Actions" [ref=e18] [cursor=pointer]:
+            - /url: /actions
+          - link "Governance Activity" [ref=e19] [cursor=pointer]:
+            - /url: /activity
+          - link "Guides" [ref=e20] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+        - generic [ref=e21]:
+          - button "Global Search" [ref=e22] [cursor=pointer]
+          - button "stake_t…yv0" [ref=e26] [cursor=pointer]
+          - button "Notifications" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: "0"
+          - button "Your governance profile" [ref=e37] [cursor=pointer]
+    - main [ref=e42]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Governance actions" [level=1] [ref=e51]
+              - paragraph [ref=e52]: Explore proposals shaping Cardano. Review the details, follow voting progress and take part in decisions that move the ecosystem forward.
+            - button [ref=e53] [cursor=pointer]
+          - region "Governance action figures" [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e61]: Total Actions
+              - generic [ref=e67]: "29"
+            - generic [ref=e68]:
+              - generic [ref=e69]: Voting Now
+              - generic [ref=e74]: "14"
+            - generic [ref=e75]:
+              - generic [ref=e76]: Expiring Soon
+              - generic [ref=e80]: "14"
+            - generic [ref=e81]:
+              - generic [ref=e82]: Enacted
+              - generic [ref=e87]: "14"
+          - navigation "Governance Actions" [ref=e89]:
+            - link "Proposed Governance Actions" [ref=e90] [cursor=pointer]:
+              - /url: /proposals
+            - link "Live Voting" [ref=e91] [cursor=pointer]:
+              - /url: /actions
+            - link "Outcomes" [ref=e92] [cursor=pointer]:
+              - /url: /actions/history
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - textbox "Search Action..." [ref=e100]
+            - 'button "Sort: Newest First" [ref=e101] [cursor=pointer]':
+              - text: "Sort:"
+              - generic [ref=e102]: Newest First
+          - generic [ref=e105]:
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - checkbox "All statuses" [ref=e109] [cursor=pointer]
+                - checkbox "Expired" [ref=e115] [cursor=pointer]
+                - checkbox "Enacted" [ref=e126] [cursor=pointer]
+                - checkbox "Ratified" [checked] [active] [ref=e132] [cursor=pointer]
+              - generic [ref=e141]:
+                - button "All Governance Actions 15" [ref=e142] [cursor=pointer]:
+                  - generic [ref=e145]: All Governance Actions
+                  - generic [ref=e146]: "15"
+                - button "Info 0" [ref=e147] [cursor=pointer]:
+                  - generic [ref=e151]: Info
+                  - generic [ref=e152]: "0"
+                - button "Treasury Withdrawal 11" [ref=e153] [cursor=pointer]:
+                  - generic [ref=e161]: Treasury Withdrawal
+                  - generic [ref=e162]: "11"
+                - button "Parameter Change 1" [ref=e163] [cursor=pointer]:
+                  - generic [ref=e166]: Parameter Change
+                  - generic [ref=e167]: "1"
+                - button "Hard Fork 0" [pressed] [ref=e168] [cursor=pointer]:
+                  - generic [ref=e175]: Hard Fork
+                  - generic [ref=e176]: "0"
+                - button "New Constitution 1" [pressed] [ref=e177] [cursor=pointer]:
+                  - generic [ref=e182]: New Constitution
+                  - generic [ref=e183]: "1"
+                - button "New Committee 1" [pressed] [ref=e184] [cursor=pointer]:
+                  - generic [ref=e191]: New Committee
+                  - generic [ref=e192]: "1"
+                - button "No Confidence 1" [ref=e193] [cursor=pointer]:
+                  - generic [ref=e199]: No Confidence
+                  - generic [ref=e200]: "1"
+            - generic [ref=e203]:
+              - article [ref=e204]:
+                - generic [ref=e205]:
+                  - generic [ref=e206]:
+                    - generic [ref=e207]: New Constitution
+                    - link "Devnet constitution proposal 20261221T062540" [ref=e208] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1hlz5jtqda9w8j39p5hurqenzhm4wl4v202n4cgn36vp6v8ps2ufqqd2jzt9
+                  - generic [ref=e209]: Enacted
+                - generic [ref=e213]:
+                  - generic [ref=e214]:
+                    - generic [ref=e215]: Submitted
+                    - generic [ref=e216]: Dec 21, 2026 · Epoch 1
+                  - generic [ref=e218]:
+                    - generic [ref=e219]: Ratified
+                    - generic [ref=e220]: Dec 21, 2026 · Epoch 3
+              - article [ref=e221]:
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - generic [ref=e224]: Update Committee
+                    - link "Devnet committee proposal 20261221T062540" [ref=e225] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1ufq9clrqxv2kskmfv540t9wp3qk9nm3lrmswstgthzdvsqlqnuzsqz888yj
+                  - generic [ref=e226]: Enacted
+                - generic [ref=e230]:
+                  - generic [ref=e231]:
+                    - generic [ref=e232]: Submitted
+                    - generic [ref=e233]: Dec 21, 2026 · Epoch 1
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: Ratified
+                    - generic [ref=e237]: Dec 21, 2026 · Epoch 2
+    - contentinfo [ref=e238]:
+      - generic [ref=e239]:
+        - generic [ref=e240]:
+          - img "Cardano GovTool" [ref=e241]
+          - paragraph [ref=e242]: A clearer connection to Cardano governance.
+          - generic [ref=e243]:
+            - link "Guides" [ref=e244] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e245] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e246] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e247]:
+          - paragraph [ref=e248]: © 2026 GovTool
+          - generic [ref=e249]:
+            - link "Privacy policy" [ref=e250] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e251] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e252] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e253] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1  | import { expect } from "@playwright/test";
+  2  | import { Logger } from "./logger";
+  3  | 
+  4  | export async function waitedLoop(
+  5  |   conditionFn,
+  6  |   timeout = 60000,
+  7  |   interval = 2000
+  8  | ) {
+  9  |   const startTime = Date.now();
+  10 |   while (Date.now() - startTime < timeout) {
+  11 |     if (await conditionFn()) return true;
+  12 |     Logger.info("Retrying the function");
+  13 |     await new Promise((resolve) => setTimeout(resolve, interval));
+  14 |   }
+  15 |   return false;
+  16 | }
+  17 | 
+  18 | export async function functionWaitedAssert(
+  19 |   fn,
+  20 |   options: {
+  21 |     timeout?: number;
+  22 |     interval?: number;
+  23 |     message?: string;
+  24 |     name?: string;
+  25 |   } = {}
+  26 | ) {
+  27 |   const startTime = Date.now();
+  28 |   const timeout = options.timeout || 60000;
+  29 |   const interval = options.interval || 2000;
+  30 |   const name = options.name || "";
+  31 | 
+  32 |   while (true) {
+  33 |     try {
+  34 |       await fn();
+  35 |       return true;
+  36 |     } catch (error) {
+  37 |       if (Date.now() - startTime >= timeout) {
+  38 |         // Callers throw strings as well as Errors; keep either's text.
+  39 |         const errorMessage =
+  40 |           options.message || (error instanceof Error ? error.message : String(error));
+  41 |         console.log(errorMessage);
+> 42 |         expect(false, { message: errorMessage }).toBe(true);
+     |                                                  ^ Error: An actionRecord type New Constitution does not contain on Ratified
+  43 |       }
+  44 |       Logger.info(`Retrying the function ${name}`);
+  45 |       await new Promise((resolve) => setTimeout(resolve, interval));
+  46 |     }
+  47 |   }
+  48 | }
+  49 | 
+```

@@ -1,0 +1,5 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Jeannette.jsonld metadata to bucket
+ℹ Waiting for tx completion: 997e8ccbff83956d59b34615a312e8588da1feff4958b53d29948948865ddd12
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

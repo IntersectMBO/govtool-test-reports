@@ -1,0 +1,5 @@
+✔ Uploaded Federico-ec35be08 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 320b89af6cf62c4086377686831f85b2f606b1bc0beea0d0e21ff37a1d1045fc
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

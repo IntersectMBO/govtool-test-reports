@@ -1,0 +1,9 @@
+✔ Uploaded Norma-0bd63842 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 51c5b7c54aa0363051d8242f38593939b779b6c94d892652167743740d1ebdfd
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 2a485354-59c6-48f7-8df8-570228ed9087-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: f6c69f7dffce65bc5b69404a70ff1a1d6fe73a4acc56407af9c4dbcdcb4c66fb
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

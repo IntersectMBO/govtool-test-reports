@@ -1,0 +1,5 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Art.jsonld metadata to bucket
+ℹ Waiting for tx completion: 7f5c1322a7f9ee1709ff5a758192fe04278353648ad667b0171089c2ab1bc551
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

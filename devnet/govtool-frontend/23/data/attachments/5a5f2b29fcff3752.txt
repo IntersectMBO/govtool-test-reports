@@ -1,0 +1,4 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Clayton.jsonld metadata to bucket
+ℹ Waiting for tx completion: 80bd27c5315ae51568fd35d0f24220f2633c40e2502046c7125677725419f081
+✔ Tx completed

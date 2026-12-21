@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qzvfqwjjv2889s9egz60tfg9tc0v9ateulgum24hkepwdva0tx5tv95uggtt2lsfl5hruxzh6zyruekthmgx43z7neksw7cgcr
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded degusto metadata to bucket
+ℹ Waiting for tx completion: 88d05daa08456e8b652bc607fbcda8b22ec030cda648e4ddd6441a60652182a8
+✔ Tx completed

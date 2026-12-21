@@ -1,0 +1,254 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 9-governance-action-history/governance-action-history.spec.ts >> Governance action history page >> actionRecord sorting and filtering >> 9C_1A. Should filter Governance Action Type on governance actions page in disconnect state
+- Location: tests/9-governance-action-history/governance-action-history.spec.ts:26:9
+
+# Error details
+
+```
+Error: An actionRecord type Protocol Parameter Change does not contain on New Constitution,Update Committee,Hard-Fork Initiation,Motion of no Confidence,Info Action
+
+expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img "Cardano GovTool" [ref=e14]
+        - navigation "Main" [ref=e15]:
+          - link "Home" [ref=e16] [cursor=pointer]:
+            - /url: /
+          - link "DRep Directory" [ref=e17] [cursor=pointer]:
+            - /url: /dreps
+          - link "Governance Actions" [ref=e18] [cursor=pointer]:
+            - /url: /actions
+          - link "Governance Activity" [ref=e19] [cursor=pointer]:
+            - /url: /activity
+          - link "Guides" [ref=e20] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+        - generic [ref=e21]:
+          - button "Global Search" [ref=e22] [cursor=pointer]
+          - button [ref=e26] [cursor=pointer]
+    - main [ref=e31]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - heading "Governance actions" [level=1] [ref=e38]
+              - paragraph [ref=e39]: Explore proposals shaping Cardano. Review the details, follow voting progress and take part in decisions that move the ecosystem forward.
+            - button [ref=e40] [cursor=pointer]
+          - region "Governance action figures" [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: Total Actions
+              - generic [ref=e54]: "29"
+            - generic [ref=e55]:
+              - generic [ref=e56]: Voting Now
+              - generic [ref=e61]: "14"
+            - generic [ref=e62]:
+              - generic [ref=e63]: Expiring Soon
+              - generic [ref=e67]: "14"
+            - generic [ref=e68]:
+              - generic [ref=e69]: Enacted
+              - generic [ref=e74]: "14"
+          - navigation "Governance Actions" [ref=e76]:
+            - link "Proposed Governance Actions" [ref=e77] [cursor=pointer]:
+              - /url: /proposals
+            - link "Live Voting" [ref=e78] [cursor=pointer]:
+              - /url: /actions
+            - link "Outcomes" [ref=e79] [cursor=pointer]:
+              - /url: /actions/history
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - textbox "Search Action..." [ref=e87]
+            - 'button "Sort: Newest First" [ref=e88] [cursor=pointer]':
+              - text: "Sort:"
+              - generic [ref=e89]: Newest First
+          - generic [ref=e92]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - checkbox "All statuses" [ref=e96] [cursor=pointer]
+                - checkbox "Expired" [ref=e102] [cursor=pointer]
+                - checkbox "Enacted" [ref=e113] [cursor=pointer]
+                - checkbox "Ratified" [ref=e119] [cursor=pointer]
+              - generic [ref=e126]:
+                - button "All Governance Actions 15" [ref=e127] [cursor=pointer]:
+                  - generic [ref=e130]: All Governance Actions
+                  - generic [ref=e131]: "15"
+                - button "Info 0" [active] [pressed] [ref=e132] [cursor=pointer]:
+                  - generic [ref=e136]: Info
+                  - generic [ref=e137]: "0"
+                - button "Treasury Withdrawal 11" [ref=e138] [cursor=pointer]:
+                  - generic [ref=e146]: Treasury Withdrawal
+                  - generic [ref=e147]: "11"
+                - button "Parameter Change 1" [pressed] [ref=e148] [cursor=pointer]:
+                  - generic [ref=e151]: Parameter Change
+                  - generic [ref=e152]: "1"
+                - button "Hard Fork 0" [pressed] [ref=e153] [cursor=pointer]:
+                  - generic [ref=e160]: Hard Fork
+                  - generic [ref=e161]: "0"
+                - button "New Constitution 1" [pressed] [ref=e162] [cursor=pointer]:
+                  - generic [ref=e167]: New Constitution
+                  - generic [ref=e168]: "1"
+                - button "New Committee 1" [pressed] [ref=e169] [cursor=pointer]:
+                  - generic [ref=e176]: New Committee
+                  - generic [ref=e177]: "1"
+                - button "No Confidence 1" [pressed] [ref=e178] [cursor=pointer]:
+                  - generic [ref=e184]: No Confidence
+                  - generic [ref=e185]: "1"
+            - generic [ref=e188]:
+              - article [ref=e189]:
+                - generic [ref=e190]:
+                  - generic [ref=e191]:
+                    - generic [ref=e192]: New Constitution
+                    - link "Devnet constitution proposal 20261221T062540" [ref=e193] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1hlz5jtqda9w8j39p5hurqenzhm4wl4v202n4cgn36vp6v8ps2ufqqd2jzt9
+                  - generic [ref=e194]: Enacted
+                - generic [ref=e198]:
+                  - generic [ref=e199]:
+                    - generic [ref=e200]: Submitted
+                    - generic [ref=e201]: Dec 21, 2026 · Epoch 1
+                  - generic [ref=e203]:
+                    - generic [ref=e204]: Ratified
+                    - generic [ref=e205]: Dec 21, 2026 · Epoch 3
+              - article [ref=e206]:
+                - generic [ref=e207]:
+                  - generic [ref=e208]:
+                    - generic [ref=e209]: Update Committee
+                    - link "Devnet committee proposal 20261221T062540" [ref=e210] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1ufq9clrqxv2kskmfv540t9wp3qk9nm3lrmswstgthzdvsqlqnuzsqz888yj
+                  - generic [ref=e211]: Enacted
+                - generic [ref=e215]:
+                  - generic [ref=e216]:
+                    - generic [ref=e217]: Submitted
+                    - generic [ref=e218]: Dec 21, 2026 · Epoch 1
+                  - generic [ref=e220]:
+                    - generic [ref=e221]: Ratified
+                    - generic [ref=e222]: Dec 21, 2026 · Epoch 2
+              - article [ref=e223]:
+                - generic [ref=e224]:
+                  - generic [ref=e225]:
+                    - generic [ref=e226]: Motion of no Confidence
+                    - link "Devnet no-confidence proposal 20261221T062540" [ref=e227] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1rprd8h0t7hx2zk8muqpnrpa0rh888gt4hjpe3fq6x487fs8yv83sq5j7le2
+                  - generic [ref=e228]: Not ratified
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: Submitted
+                    - generic [ref=e237]: Dec 21, 2026 · Epoch 1
+                  - generic [ref=e239]:
+                    - generic [ref=e240]: Not ratified
+                    - generic [ref=e241]: Dec 21, 2026 · Epoch 3
+              - article [ref=e242]:
+                - generic [ref=e243]:
+                  - generic [ref=e244]:
+                    - generic [ref=e245]: Protocol Parameter Change
+                    - link "Devnet parameter proposal 20261221T062540" [ref=e246] [cursor=pointer]:
+                      - /url: /actions/history/gov_action1hfcu0wjuakzcut5s9xelvxqwxzc9pvn9v33y9aelxu9e4x7hgkuqqugv344
+                  - generic [ref=e247]: Enacted
+                - generic [ref=e251]:
+                  - generic [ref=e252]:
+                    - generic [ref=e253]: Submitted
+                    - generic [ref=e254]: Dec 21, 2026 · Epoch 1
+                  - generic [ref=e256]:
+                    - generic [ref=e257]: Ratified
+                    - generic [ref=e258]: Dec 21, 2026 · Epoch 4
+    - contentinfo [ref=e259]:
+      - generic [ref=e260]:
+        - generic [ref=e261]:
+          - img "Cardano GovTool" [ref=e262]
+          - paragraph [ref=e263]: A clearer connection to Cardano governance.
+          - generic [ref=e264]:
+            - link "Guides" [ref=e265] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e266] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e267] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e268]:
+          - paragraph [ref=e269]: © 2026 GovTool
+          - generic [ref=e270]:
+            - link "Privacy policy" [ref=e271] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e272] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e273] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e274] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1  | import { expect } from "@playwright/test";
+  2  | import { Logger } from "./logger";
+  3  | 
+  4  | export async function waitedLoop(
+  5  |   conditionFn,
+  6  |   timeout = 60000,
+  7  |   interval = 2000
+  8  | ) {
+  9  |   const startTime = Date.now();
+  10 |   while (Date.now() - startTime < timeout) {
+  11 |     if (await conditionFn()) return true;
+  12 |     Logger.info("Retrying the function");
+  13 |     await new Promise((resolve) => setTimeout(resolve, interval));
+  14 |   }
+  15 |   return false;
+  16 | }
+  17 | 
+  18 | export async function functionWaitedAssert(
+  19 |   fn,
+  20 |   options: {
+  21 |     timeout?: number;
+  22 |     interval?: number;
+  23 |     message?: string;
+  24 |     name?: string;
+  25 |   } = {}
+  26 | ) {
+  27 |   const startTime = Date.now();
+  28 |   const timeout = options.timeout || 60000;
+  29 |   const interval = options.interval || 2000;
+  30 |   const name = options.name || "";
+  31 | 
+  32 |   while (true) {
+  33 |     try {
+  34 |       await fn();
+  35 |       return true;
+  36 |     } catch (error) {
+  37 |       if (Date.now() - startTime >= timeout) {
+  38 |         // Callers throw strings as well as Errors; keep either's text.
+  39 |         const errorMessage =
+  40 |           options.message || (error instanceof Error ? error.message : String(error));
+  41 |         console.log(errorMessage);
+> 42 |         expect(false, { message: errorMessage }).toBe(true);
+     |                                                  ^ Error: An actionRecord type Protocol Parameter Change does not contain on New Constitution,Update Committee,Hard-Fork Initiation,Motion of no Confidence,Info Action
+  43 |       }
+  44 |       Logger.info(`Retrying the function ${name}`);
+  45 |       await new Promise((resolve) => setTimeout(resolve, interval));
+  46 |     }
+  47 |   }
+  48 | }
+  49 | 
+```

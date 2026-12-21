@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpkvvqrznmf89jke9djzz50e84jgy789nxerpzrj7u6ga5nsq57r8p2mluy8r5e3gsetfvzgwp98cfeqcfmvyavc5d2sa8eauj
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+3
+✔ Uploaded ultio metadata to bucket
+ℹ Waiting for tx completion: f3c91795bce72925718023f437bc14bdf6b2dfdc7dd4e3a4e1761c311e4743a8
+✔ Tx completed

@@ -1,0 +1,6 @@
+✔ Uploaded Moshe-83e18810 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 471dddb2-0569-4ca5-9cf8-9d7d7ee8eec6-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 309d8b632e248b4a2563a62fa397b9dff49c478351d580523fbe7d59143a8ff0
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
