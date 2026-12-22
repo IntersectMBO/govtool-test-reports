@@ -1,0 +1,4 @@
+✔ Uploaded Beau-39b04e9e metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 525ead66aef241f3ea122b936b597c8feb0b451cad23bb42e4cbc23aed4194b4
+✔ Tx completed

@@ -1,0 +1,6 @@
+✔ Uploaded Prudence-99165e24 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 806dec06-a171-4588-a6fe-8e5cb4d017db-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: e02512159622d34298f02b82c1c10950c3957a369b0c8b3667b077010059a936
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

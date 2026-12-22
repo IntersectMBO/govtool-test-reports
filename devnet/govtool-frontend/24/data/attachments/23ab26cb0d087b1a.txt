@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qzp46f27h0cjax7mu0ch3tja6mzcqv7zg9yzl9y4kadqx2xjlxuwnjxeef96e9rkvcekhtt5wtxhhm540ggzrv53u75q4spy28
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded vesco metadata to bucket
+ℹ Waiting for tx completion: fddb99796a65b618c87084ac9a59550349bf2ee4c03f7fb21ae0a646e3eb9d4e
+✔ Tx completed

@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qrm44zsl3tlanusc9hew4d4qnuv69uyey9tvtjptapq9zlxllenkj0zn00wc8knsaenfze9ka9384236g5gealqcu83qe7avup
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded coadunatio metadata to bucket
+ℹ Waiting for tx completion: 996f736976b7c2bb048622371f381d08eb6b4038e34e4c6e9b4f0a60959ee5a3
+✔ Tx completed

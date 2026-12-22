@@ -1,0 +1,4 @@
+✔ Uploaded Jasen-3b08a069 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 30ef0c449a49ece7a9ea9cab747b2f1a4dc00bd08ccf626661b3b2c208547552
+✔ Tx completed

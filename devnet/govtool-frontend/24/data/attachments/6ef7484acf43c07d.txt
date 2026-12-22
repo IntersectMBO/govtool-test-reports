@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qzcmrtta4vaq9mkgz6l56z7g93utyf04va8uak8fe358ynm0hg4dsjv4pvvjju5g7twrxxheckheh9gqlwgz8ed6whzqg0dkcs
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded catena metadata to bucket
+ℹ Waiting for tx completion: 4cc46c9cf4155fdc1e357bcd8076e66443ba7c33f62d81369cee9826a37d8a78
+✔ Tx completed
