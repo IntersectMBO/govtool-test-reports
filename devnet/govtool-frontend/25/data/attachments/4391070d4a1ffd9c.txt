@@ -1,0 +1,5 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Sim.jsonld metadata to bucket
+ℹ Waiting for tx completion: 5364c6006ada70cce0cfcfcd5cd20eee2eb106601adca3549e2610cf6ee6bd00
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

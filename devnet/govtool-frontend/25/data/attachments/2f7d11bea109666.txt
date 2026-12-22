@@ -1,0 +1,6 @@
+✔ Uploaded Xzavier-fe563149 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 5a1c541d-cb67-4a70-b0a9-1905123e3fe9-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 7c8c3603d4006247c2c41ab8e98d26c29527e7e84e4c6b907ed79ef6a573d45c
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

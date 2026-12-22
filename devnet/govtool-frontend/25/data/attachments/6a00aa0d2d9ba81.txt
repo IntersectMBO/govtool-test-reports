@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qz80sgctsh70dmw8ye03r6ye2lk95vyy8wuankfugx8cevg30gz5spheq5gvdkn0aaf7tvy6rnjdujqtgusmnxudr47snkmxda
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded fugiat metadata to bucket
+ℹ Waiting for tx completion: 4319e55c50229925cd4fd595d6dd2924838bc77bef0e2a3f479db5a92c9bdbf1
+✔ Tx completed

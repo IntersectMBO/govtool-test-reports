@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpf45730ncyq3uahq9fctj0wgnqalc0nfr0q858d4m2k28ln675wxvm98amc7gvp5ml36qe0j9q7a8tjckqp6znqtt9q47wwk6
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded tepidus metadata to bucket
+ℹ Waiting for tx completion: 76a41931fab2b1bf3a9f3432e89654d3100048a49da2992f80f8170f769672e7
+✔ Tx completed

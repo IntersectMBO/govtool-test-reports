@@ -1,0 +1,9 @@
+✔ Uploaded Jaqueline-9fe20acb metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 73d19e3128180093d2610abb8f039e121bae2dfe05f0ee261ae0c85086f05a2c
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 0a6ff1d0-0c3f-4aa3-b3fd-5e86574bdf31-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: c47eb9c2407294facc4cd293110fc7defc484d82b7dc90742dcf72b07a519c33
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

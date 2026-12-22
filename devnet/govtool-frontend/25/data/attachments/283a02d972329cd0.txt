@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qqe6trtsx2ek7pt9enpl43zsccq67ap8nuxe8lscgnlypfpujnkgfzelv6dpjgzxfsdrazzy7gjs94dnv4tt75nfydwsz5m602
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded comes metadata to bucket
+ℹ Waiting for tx completion: e344f106794ea033527fbd18a7de52ca66454e35f4fc619741ac5787a553aa17
+✔ Tx completed

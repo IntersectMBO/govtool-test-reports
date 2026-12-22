@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qznewvpf2lghk9vd4hu0uqwcr4e7x4hpyz8uw8ngnm6wc9q7q7fkprg2r2u5g60mpmsph5ya2erqaec0575yjv20vu4sgt69mt
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+3
+✔ Uploaded solus metadata to bucket
+ℹ Waiting for tx completion: 99cbf23c810b942eff25cdd396e2fe7b2878e070a3012554f3f26db7593e3042
+✔ Tx completed
