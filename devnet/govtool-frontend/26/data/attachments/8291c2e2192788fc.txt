@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qr2c60ftkswg2sxtrgha874drxvauf89zks00hmhepx48xt8d9ua8fensldxumvn0ycp3ny6nf5y7r7p32tm8pjfke7qwkscll
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+3
+✔ Uploaded delibero metadata to bucket
+ℹ Waiting for tx completion: 7e3c74c6457788916bf1f46e571e2b7cd2f3ce9437092ed0a5dbfe335ff0331f
+✔ Tx completed

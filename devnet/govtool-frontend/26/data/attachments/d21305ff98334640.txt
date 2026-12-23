@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qq05zt0as588jlm0pgrder8w7278dkccu5vwht02fqrhedzlyrs4wwd6mfvqvh3xqmfxlzz9apmxdkx8znm4yn8el3ks9tu8c0
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded aveho metadata to bucket
+ℹ Waiting for tx completion: d1aaacd4e10360229f3255fffbe0cbbcf793645ad141b4ed573b75f56a352004
+✔ Tx completed

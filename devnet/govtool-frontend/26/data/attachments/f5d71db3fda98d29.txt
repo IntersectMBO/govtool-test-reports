@@ -1,0 +1,5 @@
+✔ Uploaded Ludwig.jsonld metadata to bucket
+ℹ Waiting for tx completion: bb99f247434e13e5810a1ea71d18ee34b4927c0df38cd770013aeae85e37593a
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

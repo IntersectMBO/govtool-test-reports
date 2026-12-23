@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpksyjeu0ff0meearnd6j3kutjtcgnjyx99kt6q66cqmdq8kwf33v8wsunsawrkr4etx4f7g704p22f6ef7z48dynvaq0ajv74
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded vorago metadata to bucket
+ℹ Waiting for tx completion: f99e1553d56b51237e0c69ebd0ac041e350f5bd3b1f72bf4fb98c1c347edd7c5
+✔ Tx completed

@@ -1,0 +1,9 @@
+✔ Uploaded Teagan-5659fc94 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 9e0f998732f9b5f3403050943d1b9408132b3c6f89ca5f530be7ee371e0f3fbe
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 156cbef2-92a7-4da8-abbb-7ff8c65e875d-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: b45e7eef8285dfcd6e53fe218710ef0b3a526740443571960e8a3d7c2bea3258
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

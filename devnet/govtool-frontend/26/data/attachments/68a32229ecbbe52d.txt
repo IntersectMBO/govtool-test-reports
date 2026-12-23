@@ -1,0 +1,4 @@
+✔ Uploaded Larue.jsonld metadata to bucket
+ℹ Waiting for tx completion: 8e5db1c0d14add9bcb3a362981738b1c67c31704dff1efe7f3845c128e533a69
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

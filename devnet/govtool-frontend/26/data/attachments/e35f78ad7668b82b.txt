@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpkddsvhtq3n6r5sw90a9lj47fany29ectegva0c38s662xqlvvangx7wph2fszzq89a2ze5r0zvp9x454v3dydle8qszsf8zj
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded debeo metadata to bucket
+ℹ Waiting for tx completion: 23f0852e01462676b1ac37dde88ea725df80b48e5cdc477799cd3c02768a1658
+✔ Tx completed
