@@ -1,0 +1,6 @@
+✔ Uploaded Mossie-30fb7246 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 198aad7f-9a6c-4361-81ec-f7aa0e39cc8d-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: dc7090d042b828016c14a9fc859ce487d092f4c8b40af2ba0b14c5d3970ae6f3
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

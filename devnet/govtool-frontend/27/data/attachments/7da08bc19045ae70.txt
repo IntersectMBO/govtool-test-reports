@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qq7l7pqxdf3luh6mjdhr643vfpeg07km52ehvj32y0j4rpl6smwvfaw3lx2ea3sl9luuu4zdp4f8h2qhc6hjl835dhjqqguyta
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+3
+✔ Uploaded tergeo metadata to bucket
+ℹ Waiting for tx completion: e7840d4afd07f34d8ab3e344a240f25e1ebc34c0499df9e920913c8ff968ed81
+✔ Tx completed

@@ -1,0 +1,295 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 3-drep-registration/dRepRegistration.dRep.spec.ts >> Temporary DReps >> 3G. Should show confirmation message with link to view transaction, when DRep registration txn is submitted
+- Location: tests/3-drep-registration/dRepRegistration.dRep.spec.ts:117:7
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('governance-action-submitted-modal')
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 5000ms
+  - waiting for getByTestId('governance-action-submitted-modal')
+
+```
+
+```yaml
+- text: "Network: undefined |"
+- link "Go to Mainnet":
+  - /url: https://gov.tools/
+- banner:
+  - link "Skip to main content":
+    - /url: "#main-content"
+  - link "Cardano GovTool":
+    - /url: /dashboard
+    - img "Cardano GovTool"
+  - navigation "Main":
+    - link "Home":
+      - /url: /dashboard
+    - link "DRep Directory":
+      - /url: /dreps
+    - link "Governance Actions":
+      - /url: /actions
+    - link "Governance Activity":
+      - /url: /activity
+    - link "Guides":
+      - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+  - button "stake_t…fpj"
+- main:
+  - button "Back to dashboard"
+  - group "Become a DRep, step 5 of 5":
+    - text: Become a DRep Step 5 of 5
+    - list:
+      - listitem: Understand
+      - listitem: Profile
+      - listitem: Prepare file
+      - listitem: Publish
+      - listitem: Confirm
+  - text: Registration confirmed
+  - heading "You’re now a DRep" [level=1]
+  - paragraph: Your DRep ID is active on Cardano and your public profile is available to delegators.
+  - text: Your DRep ID drep1yfgpljaglfuxy8v2u5cxv89clmnux8jeqd8k22ez2aeuwfcuhlmav
+  - button "Copy"
+  - text: DRep name Kane Confirmed 24 Dec 2026 · 09:00 UTC Ready to participate Delegators can now find your profile. Visit your dashboard to track delegated voting power and review Governance Actions.
+  - button "Back to Dashboard"
+  - button "View your profile"
+- contentinfo:
+  - img "Cardano GovTool"
+  - paragraph: A clearer connection to Cardano governance.
+  - link "Guides":
+    - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+  - link "FAQs":
+    - /url: https://docs.gov.tools/cardano-govtool/faqs
+  - link "Intersect ↗":
+    - /url: https://www.intersectmbo.org/
+  - paragraph: © 2026 GovTool
+  - link "Privacy policy":
+    - /url: https://docs.gov.tools/legal/privacy-policy
+  - link "Terms of Use":
+    - /url: https://docs.gov.tools/legal/terms-of-use
+  - link "Help":
+    - /url: https://docs.gov.tools/cardano-govtool/support
+  - button "Feedback"
+- status:
+  - text: Transaction in progress. Please wait.
+  - button "Close"
+```
+
+# Test source
+
+```ts
+  29  |  * registerDRep wallets had it.
+  30  |  */
+  31  | function unregisteredDRepWallet(name: string) {
+  32  |   return stakeRegisteredWallet(singleUseWalletName(name), 600);
+  33  | }
+  34  | 
+  35  | test.describe("Logged in DReps", () => {
+  36  |   test.use({ walletName: "dRep01" });
+  37  | 
+  38  |   test.beforeAll(async () => {
+  39  |     test.setTimeout(2 * environments.txTimeOut);
+  40  |     await sharedDRep("dRep01");
+  41  |   });
+  42  | 
+  43  |   test("3A. Should show dRepId on dashboard and enable voting on governance actions after connecting registered dRep Wallet", async ({
+  44  |     page,
+  45  |   }) => {
+  46  |     await page.goto("/");
+  47  | 
+  48  |     await expect(page.getByTestId("drep-dashboard")).toBeVisible({
+  49  |       timeout: 60_000,
+  50  |     });
+  51  | 
+  52  |     
+  53  |     const governanceActionsPage = new GovernanceActionsPage(page);
+  54  |     
+  55  |     await governanceActionsPage.goto();
+  56  |     
+  57  |     await governanceActionsPage.getFirstProposal();
+  58  |     const governanceActionDetailsPage =
+  59  |       await governanceActionsPage.viewFirstProposalByGovernanceAction(
+  60  |         GovernanceActionType.InfoAction
+  61  |       );
+  62  | 
+  63  |     await expect(governanceActionDetailsPage.voteBtn).toBeVisible({
+  64  |       timeout: 60_000,
+  65  |     });
+  66  |   });
+  67  | 
+  68  |   test("3H. Should Update DRep data", async ({ page, wallet }, testInfo) => {
+  69  |     test.setTimeout(testInfo.timeout + environments.txTimeOut);
+  70  | 
+  71  |     await page.goto("/");
+  72  | 
+  73  |     // Add an assertion to prevent clicking on "View Your dRep Details".
+  74  |     await expect(
+  75  |       page.getByTestId("dRep-id-display-card-dashboard")
+  76  |     ).toContainText(wallet!.dRepId, { timeout: 20_000 });
+  77  | 
+  78  |     await page.getByTestId("view-drep-details-button").click();
+  79  |     await page.getByTestId("edit-drep-data-button").click();
+  80  |     const editDRepPage = new DRepRegistrationPage(page);
+  81  | 
+  82  |     const newDRepName = faker.person.firstName();
+  83  | 
+  84  |     await editDRepPage.register({
+  85  |       name: newDRepName,
+  86  |       objectives: faker.lorem.paragraph(2),
+  87  |       motivations: faker.lorem.paragraph(2),
+  88  |       qualifications: faker.lorem.paragraph(2),
+  89  |       paymentAddress: await randomAddress(),
+  90  |       linksReferenceLinks: [
+  91  |         {
+  92  |           url: faker.internet.url(),
+  93  |           description: faker.internet.displayName(),
+  94  |         },
+  95  |       ],
+  96  |       identityReferenceLinks: [
+  97  |         {
+  98  |           url: faker.internet.url(),
+  99  |           description: faker.internet.displayName(),
+  100 |         },
+  101 |       ],
+  102 |     });
+  103 |     await page.getByTestId("confirm-modal-button").click();
+  104 |   });
+  105 | 
+  106 |   test("3S. Should restrict dRep registration for dRep", async ({ page }) => {
+  107 |     await page.goto(`${environments.frontendUrl}/my/drep/register`);
+  108 | 
+  109 |     await expect(page.getByText("You already are a DRep")).toBeVisible({
+  110 |       timeout: 60_000,
+  111 |     });
+  112 |     await expect(page.getByTestId("name-input")).not.toBeVisible();
+  113 |   });
+  114 | });
+  115 | 
+  116 | test.describe("Temporary DReps", () => {
+  117 |   test("3G. Should show confirmation message with link to view transaction, when DRep registration txn is submitted", async ({
+  118 |     browser,
+  119 |   }, testInfo) => {
+  120 |     test.setTimeout(testInfo.timeout + 2 * environments.txTimeOut);
+  121 | 
+  122 |     const wallet = await unregisteredDRepWallet("3G:dRep");
+  123 |     const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  124 | 
+  125 |     const dRepRegistrationPage = new DRepRegistrationPage(dRepPage);
+  126 |     await dRepRegistrationPage.goto();
+  127 |     await dRepRegistrationPage.register({ name: faker.person.firstName() });
+  128 | 
+> 129 |     await expect(dRepRegistrationPage.registrationSuccessModal).toBeVisible();
+      |                                                                 ^ Error: expect(locator).toBeVisible() failed
+  130 |     await expect(
+  131 |       dRepRegistrationPage.registrationSuccessModal.getByText("this link")
+  132 |     ).toBeVisible();
+  133 |   });
+  134 | 
+  135 |   test("3Q Should not list dRep in the dRep directory when 'doNotList' is checked during registration", async ({
+  136 |     browser,
+  137 |   }, testInfo) => {
+  138 |     test.setTimeout(testInfo.timeout + 2 * environments.txTimeOut);
+  139 | 
+  140 |     const wallet = await unregisteredDRepWallet("3Q:dRep");
+  141 |     const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  142 | 
+  143 |     const dRepRegistrationPage = new DRepRegistrationPage(dRepPage);
+  144 |     await dRepRegistrationPage.goto();
+  145 |     await dRepRegistrationPage.register({
+  146 |       name: faker.person.firstName(),
+  147 |       donNotList: true,
+  148 |     });
+  149 | 
+  150 |     await dRepRegistrationPage.confirmBtn.click();
+  151 | 
+  152 |     await expect(dRepPage.getByTestId("d-rep-in-progress")).not.toBeVisible({
+  153 |       timeout: 60_000,
+  154 |     });
+  155 | 
+  156 |     // connected state
+  157 |     const dRepDirectoryPage = new DRepDirectoryPage(dRepPage);
+  158 |     await dRepDirectoryPage.verifyDRepInList(wallet.dRepId);
+  159 | 
+  160 |     // disconnected state
+  161 |     await new LoginPage(dRepPage).logout();
+  162 |     await dRepDirectoryPage.verifyDRepInList(wallet.dRepId);
+  163 |   });
+  164 | 
+  165 |   test("3J. Should verify retire as DRep", async ({ browser }, testInfo) => {
+  166 |     test.setTimeout(testInfo.timeout + 2 * environments.txTimeOut);
+  167 | 
+  168 |     const wallet = await registeredDRepWallet("3J:dRep");
+  169 |     const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  170 | 
+  171 |     await dRepPage.goto("/");
+  172 |     await dRepPage.getByTestId("retire-button").click();
+  173 |     await dRepPage.getByTestId("retirement-ack-voting").check();
+  174 |     await dRepPage.getByTestId("retirement-ack-deposit").check();
+  175 |     await dRepPage.getByTestId("continue-retirement-button").click();
+  176 | 
+  177 |     await expect(
+  178 |       dRepPage.getByTestId("retirement-transaction-submitted-modal")
+  179 |     ).toBeVisible({ timeout: 15_000 });
+  180 |   });
+  181 | 
+  182 |   test("3K. Verify DRep behavior in retired state", async ({
+  183 |     browser,
+  184 |   }, testInfo) => {
+  185 |     test.setTimeout(testInfo.timeout + 3 * environments.txTimeOut);
+  186 | 
+  187 |     const wallet = await registeredDRepWallet("3K:dRep");
+  188 |     const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  189 | 
+  190 |     await dRepPage.goto("/");
+  191 |     await dRepPage.getByTestId("retire-button").click();
+  192 |     await dRepPage.getByTestId("retirement-ack-voting").check();
+  193 |     await dRepPage.getByTestId("retirement-ack-deposit").check();
+  194 |     await waitForTxConfirmation(dRepPage, async () => {
+  195 |       await dRepPage.getByTestId("continue-retirement-button").click();
+  196 |       await expect(
+  197 |         dRepPage.getByTestId("retirement-transaction-submitted-modal")
+  198 |       ).toBeVisible({ timeout: 60_000 });
+  199 |       await dRepPage.getByTestId("confirm-modal-button").click();
+  200 |     });
+  201 | 
+  202 |     await expect(dRepPage.getByTestId("retired-drep-dashboard")).toBeVisible({
+  203 |       timeout: 20_000,
+  204 |     });
+  205 | 
+  206 |     await expect(
+  207 |       dRepPage.getByTestId("dRep-id-display-card-dashboard")
+  208 |     ).not.toBeVisible();
+  209 | 
+  210 |     const governanceActionsPage = new GovernanceActionsPage(dRepPage);
+  211 |     await governanceActionsPage.goto();
+  212 |     const govActionDetailsPage =
+  213 |       await governanceActionsPage.viewFirstProposal();
+  214 |     await expect(govActionDetailsPage.voteBtn).not.toBeVisible();
+  215 |   });
+  216 | 
+  217 |   test("3I. Should display 'In Progress' status on dashboard until blockchain confirms DRep registration", async ({
+  218 |     browser,
+  219 |   }, testInfo) => {
+  220 |     test.setTimeout(testInfo.timeout + 2 * environments.txTimeOut);
+  221 | 
+  222 |     const wallet = await unregisteredDRepWallet("3I:dRep");
+  223 |     const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  224 | 
+  225 |     // A devnet block can include the registration before the dashboard
+  226 |     // opens, and the app's first status check then ends "In Progress" at
+  227 |     // once. Report the transaction unconfirmed until the dashboard shows it.
+  228 |     const transactionStatus = "**/transaction/status/**";
+  229 |     await dRepPage.route(transactionStatus, (route) =>
+```

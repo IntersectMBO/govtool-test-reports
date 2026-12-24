@@ -1,0 +1,5 @@
+✔ Uploaded Alice.jsonld metadata to bucket
+ℹ Waiting for tx completion: 1701dc9854f4d321602d0853a4431f4c453fa585cc454e461029a00522392b60
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

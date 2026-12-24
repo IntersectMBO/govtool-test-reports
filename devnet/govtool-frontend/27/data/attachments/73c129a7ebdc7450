@@ -1,0 +1,423 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 2-delegation/delegationFunctionality.delegation.spec.ts >> Multiple delegations >> 2R. Should not let a second delegation start while the previous one is pending
+- Location: tests/2-delegation/delegationFunctionality.delegation.spec.ts:222:7
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for getByTestId('delegation-review-hide')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: "Network: undefined"
+      - generic [ref=e7]: "|"
+      - link [ref=e8] [cursor=pointer]:
+        - /url: https://gov.tools/
+        - text: Go to Mainnet
+    - generic [ref=e9]:
+      - banner [ref=e10]:
+        - link [ref=e11] [cursor=pointer]:
+          - /url: "#main-content"
+          - text: Skip to main content
+        - generic [ref=e12]:
+          - link [ref=e13] [cursor=pointer]:
+            - /url: /dashboard
+          - navigation [ref=e15]:
+            - link [ref=e16] [cursor=pointer]:
+              - /url: /dashboard
+              - text: Home
+            - link [ref=e17] [cursor=pointer]:
+              - /url: /dreps
+              - text: DRep Directory
+            - link [ref=e18] [cursor=pointer]:
+              - /url: /actions
+              - text: Governance Actions
+            - link [ref=e19] [cursor=pointer]:
+              - /url: /activity
+              - text: Governance Activity
+            - link [ref=e20] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+              - text: Guides
+          - generic [ref=e21]:
+            - button [ref=e22] [cursor=pointer]
+            - button [ref=e26] [cursor=pointer]:
+              - generic [ref=e29]: stake_t…xcj
+            - button [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: "1"
+            - button [ref=e38] [cursor=pointer]
+      - main [ref=e43]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - heading [level=1] [ref=e48]: Find your Delegate Representatives
+              - paragraph [ref=e49]: Find your designated Representative and explore their role, responsibilities, and representation of your constituency.
+            - button [ref=e50] [cursor=pointer]: Become a DRep
+          - generic [ref=e55]:
+            - heading [level=2] [ref=e56]:
+              - text: You have delegated
+              - strong [ref=e57]: ₳ 48
+              - text: "to:"
+            - article [ref=e59]:
+              - generic [ref=e60]:
+                - generic [ref=e62]:
+                  - link [ref=e63] [cursor=pointer]:
+                    - /url: /dreps/drep1jlwdu5vpc0j872tzzy09tjtzqd92m4maeemdk572204msmw403f
+                    - text: Carlton
+                  - generic [ref=e64]:
+                    - generic [ref=e65]: Active
+                    - generic [ref=e67]: Your DRep
+                - button [ref=e68] [cursor=pointer]
+              - generic [ref=e73]: Adfectus tutamen sophismata astrum adstringo demitto. Coruscus crur vitium denique.
+              - generic [ref=e76]:
+                - generic [ref=e77]:
+                  - generic [ref=e78]: Voting power
+                  - generic [ref=e79]: ₳ 145
+                - generic [ref=e80]:
+                  - generic [ref=e81]: Delegators
+                  - generic [ref=e82]: "3"
+          - generic [ref=e83]:
+            - heading [level=2] [ref=e84]: Delegation Options
+            - button [ref=e86] [cursor=pointer]:
+              - paragraph [ref=e88]: Automated Voting Options
+          - generic [ref=e91]:
+            - heading [level=2] [ref=e92]: Find a DRep
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - textbox [ref=e99]:
+                  - /placeholder: Search for a DRep name or ID
+                  - text: drep1jlwdu5vpc0j872tzzy09tjtzqd92m4maeemdk572204msmw403f
+                - button [ref=e100] [cursor=pointer]
+              - button [ref=e104] [cursor=pointer]:
+                - text: "Status:"
+                - generic [ref=e105]: All
+              - button [ref=e108] [cursor=pointer]:
+                - text: "Sort by:"
+                - generic [ref=e109]: Voting Activity
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - text: "Active filters:"
+                - generic [ref=e114]: "1"
+              - generic [ref=e115]:
+                - generic [ref=e116]: "\"drep1jlwdu5vpc0j872tzzy09tjtzqd92m4maeemdk572204msmw403f\""
+                - button [ref=e117] [cursor=pointer]
+              - button [ref=e121] [cursor=pointer]: Clear all
+            - paragraph [ref=e122]: Found 1 DRep out of a total of 20
+            - list [ref=e123]:
+              - listitem [ref=e124]:
+                - article [ref=e125]:
+                  - generic [ref=e126]:
+                    - generic [ref=e128]:
+                      - link [ref=e129] [cursor=pointer]:
+                        - /url: /dreps/drep1jlwdu5vpc0j872tzzy09tjtzqd92m4maeemdk572204msmw403f
+                        - text: Carlton
+                      - generic [ref=e130]:
+                        - generic [ref=e131]: Active
+                        - generic [ref=e133]: Your DRep
+                    - button [ref=e134] [cursor=pointer]
+                  - generic [ref=e139]: Adfectus tutamen sophismata astrum adstringo demitto. Coruscus crur vitium denique.
+                  - generic [ref=e142]:
+                    - generic [ref=e143]:
+                      - generic [ref=e144]: Voting power
+                      - generic [ref=e145]: ₳ 145
+                    - generic [ref=e146]:
+                      - generic [ref=e147]: Delegators
+                      - generic [ref=e148]: "1"
+            - navigation [ref=e149]:
+              - generic [ref=e150]:
+                - paragraph [ref=e151]: Showing 1–1 of 1 results
+                - generic [ref=e152]:
+                  - paragraph [ref=e153]: "Rows per page:"
+                  - generic [ref=e154]:
+                    - combobox [ref=e155] [cursor=pointer]: "12"
+                    - textbox: "12"
+              - generic [ref=e156]:
+                - button [disabled]:
+                  - generic: ←
+                  - text: Previous
+                - button [ref=e157] [cursor=pointer]: "1"
+                - button [disabled]:
+                  - text: Next
+                  - generic: →
+          - generic [ref=e160]:
+            - generic [ref=e162]:
+              - text: Governance
+              - heading [level=2] [ref=e163]: What is a DRep? Shape Cardano's future with your voice.
+              - paragraph [ref=e164]: Delegated Representatives (DReps) vote on governance actions on behalf of ADA holders. Learn how you can make an impact in Cardano's on-chain democracy.
+            - link [ref=e165] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool/dreps
+              - text: Learn about DReps
+      - contentinfo [ref=e168]:
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - paragraph [ref=e172]: A clearer connection to Cardano governance.
+            - generic [ref=e173]:
+              - link [ref=e174] [cursor=pointer]:
+                - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+                - text: Guides
+              - link [ref=e175] [cursor=pointer]:
+                - /url: https://docs.gov.tools/cardano-govtool/faqs
+                - text: FAQs
+              - link [ref=e176] [cursor=pointer]:
+                - /url: https://www.intersectmbo.org/
+                - text: Intersect ↗
+          - generic [ref=e177]:
+            - paragraph [ref=e178]: © 2026 GovTool
+            - generic [ref=e179]:
+              - link [ref=e180] [cursor=pointer]:
+                - /url: https://docs.gov.tools/legal/privacy-policy
+                - text: Privacy policy
+              - link [ref=e181] [cursor=pointer]:
+                - /url: https://docs.gov.tools/legal/terms-of-use
+                - text: Terms of Use
+              - link [ref=e182] [cursor=pointer]:
+                - /url: https://docs.gov.tools/cardano-govtool/support
+                - text: Help
+              - button [ref=e183] [cursor=pointer]: Feedback
+  - dialog [ref=e186]:
+    - generic [ref=e187]:
+      - generic [ref=e188]:
+        - status [ref=e189]:
+          - heading "Voting delegation confirmed" [level=2] [ref=e194]
+          - paragraph [ref=e195]: Cardano has confirmed Carlton as your DRep. Your ADA remains in your wallet.
+        - button "Close" [ref=e196] [cursor=pointer]
+      - generic [ref=e200]:
+        - generic [ref=e201]:
+          - generic [ref=e202]: Transaction ID
+          - button "Copy transaction ID" [ref=e203] [cursor=pointer]:
+            - generic [ref=e204]: 3bb634cbd5b671850c887ea30cca59578837ff1f19fba2562d2e7d69c76574b7
+        - generic [ref=e209]:
+          - generic [ref=e210]: Destination
+          - generic [ref=e211]: Carlton
+        - generic [ref=e212]:
+          - generic [ref=e213]: Voting power
+          - generic [ref=e214]: ₳ 48
+      - generic [ref=e216]:
+        - button "Close" [ref=e217] [cursor=pointer]
+        - button "View your DRep" [ref=e218] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  140 | 
+  141 |   test("2E. Should register as Direct voter", async ({}, testInfo) => {
+  142 |     test.setTimeout(testInfo.timeout + environments.txTimeOut);
+  143 | 
+  144 |     await dRepPage.getByTestId("register-as-sole-voter-button").click();
+  145 |     await waitForTxConfirmation(dRepPage, async () => {
+  146 |       await dRepPage.getByTestId("continue-button").click();
+  147 |       await expect(
+  148 |         dRepPage.getByTestId("registration-transaction-submitted-modal")
+  149 |       ).toBeVisible({ timeout: 60_000 });
+  150 |       await dRepPage.getByTestId("confirm-modal-button").click();
+  151 |     });
+  152 | 
+  153 |     // Checks in dashboard
+  154 |     await expect(dRepPage.getByText("You are a Direct Voter")).toBeVisible({
+  155 |       timeout: 60_000,
+  156 |     });
+  157 |     await expect(
+  158 |       dRepPage.getByTestId("register-as-sole-voter-button")
+  159 |     ).not.toBeVisible();
+  160 |     await expect(
+  161 |       dRepPage.getByTestId("retire-as-sole-voter-button")
+  162 |     ).toBeVisible();
+  163 |   });
+  164 | 
+  165 |   test("2S. Should retire as a Direct Voter on delegating to another DRep", async ({}, testInfo) => {
+  166 |     test.setTimeout(testInfo.timeout + environments.txTimeOut);
+  167 | 
+  168 |     await dRepPage.getByTestId("register-as-sole-voter-button").click();
+  169 |     await waitForTxConfirmation(dRepPage, async () => {
+  170 |       await dRepPage.getByTestId("continue-button").click();
+  171 |       await expect(
+  172 |         dRepPage.getByTestId("registration-transaction-submitted-modal")
+  173 |       ).toBeVisible({ timeout: 60_000 });
+  174 |       await dRepPage.getByTestId("confirm-modal-button").click();
+  175 |     });
+  176 |     await expect(dRepPage.getByText("You are a Direct Voter")).toBeVisible({
+  177 |       timeout: 60_000,
+  178 |     });
+  179 | 
+  180 |     const dRepDirectoryPage = new DRepDirectoryPage(dRepPage);
+  181 |     await dRepDirectoryPage.goto();
+  182 | 
+  183 |     await dRepDirectoryPage.delegateToDRep(await dRepIdOf("dRep01"));
+  184 |     await dRepPage.goto("/dashboard");
+  185 | 
+  186 |     await expect(
+  187 |       dRepPage.getByText("You Have Retired as a Direct")
+  188 |     ).toBeVisible({ timeout: 60_000 });
+  189 |   });
+  190 | });
+  191 | 
+  192 | test("2G. Should delegate to myself", async ({ browser }, testInfo) => {
+  193 |   test.setTimeout(testInfo.timeout + 3 * environments.txTimeOut);
+  194 | 
+  195 |   // Single use: the test leaves the DRep delegated to itself.
+  196 |   const wallet = await registeredDRepWallet(singleUseWalletName("2G:dRep"));
+  197 |   const dRepId = wallet.dRepId;
+  198 | 
+  199 |   const dRepPage = await createNewPageWithWallet(browser, { wallet });
+  200 | 
+  201 |   const dRepDirectoryPage = new DRepDirectoryPage(dRepPage);
+  202 |   await dRepDirectoryPage.goto();
+  203 | 
+  204 |   await dRepDirectoryPage.delegateToDRep(dRepId);
+  205 | 
+  206 |   // A DRep delegated to itself keeps its own list card (no separate
+  207 |   // delegated card, which shows another DRep), and the card's delegate
+  208 |   // button goes once the delegation is the current one.
+  209 |   const ownCard = dRepDirectoryPage.currentPage.getByTestId(
+  210 |     `${dRepId}-drep-card`
+  211 |   );
+  212 |   await expect(ownCard).toBeVisible({ timeout: 60_000 });
+  213 |   await expect(ownCard.getByTestId(`${dRepId}-delegate-button`)).toHaveCount(
+  214 |     0,
+  215 |     { timeout: 60_000 }
+  216 |   );
+  217 | });
+  218 | 
+  219 | test.describe("Multiple delegations", () => {
+  220 |   test.use({ walletName: "adaHolder05", singleUseWallet: true });
+  221 | 
+  222 |   test("2R. Should not let a second delegation start while the previous one is pending", async ({
+  223 |     page,
+  224 |   }) => {
+  225 |     const dRepDirectoryPage = new DRepDirectoryPage(page);
+  226 |     await dRepDirectoryPage.goto();
+  227 | 
+  228 |     const dRepIdFirst = await dRepIdOf("dRep01");
+  229 |     const dRepIdSecond = await dRepIdOf("dRep02");
+  230 | 
+  231 |     await dRepDirectoryPage.searchInput.fill(dRepIdFirst);
+  232 | 
+  233 |     await page.getByTestId(`${dRepIdFirst}-delegate-button`).click();
+  234 |     await page.getByTestId("continue-to-wallet-button").click();
+  235 | 
+  236 |     await expect(page.getByTestId("alert-warning")).toHaveText(/in progress/i, {
+  237 |       timeout: 60_000,
+  238 |     });
+  239 |     // The review dialog stays open over the directory until hidden.
+> 240 |     await page.getByTestId("delegation-review-hide").click();
+      |                                                      ^ Error: locator.click: Test timeout of 90000ms exceeded.
+  241 | 
+  242 |     // The directory disables Delegate while a delegation is pending, rather
+  243 |     // than let the user sign a second one and then say it must wait.
+  244 |     await dRepDirectoryPage.searchInput.fill(dRepIdSecond);
+  245 |     await expect(
+  246 |       page.getByTestId(`${dRepIdSecond}-delegate-button`)
+  247 |     ).toBeDisabled({ timeout: 60_000 });
+  248 |   });
+  249 | });
+  250 | 
+  251 | test.describe("No confidence delegation", () => {
+  252 |   test.use({ walletName: "adaHolder04", singleUseWallet: true });
+  253 | 
+  254 |   test("2V. Should show delegated voting power to No confidence", async ({
+  255 |     page,
+  256 |     wallet,
+  257 |   }, testInfo) => {
+  258 |     test.setTimeout(testInfo.timeout + environments.txTimeOut);
+  259 | 
+  260 |     const dRepDirectoryPage = new DRepDirectoryPage(page);
+  261 |     await dRepDirectoryPage.goto();
+  262 | 
+  263 |     await dRepDirectoryPage.automaticDelegationOptionsDropdown.click();
+  264 |     await waitForTxConfirmation(page, () =>
+  265 |       page
+  266 |         .getByTestId("signal-no-confidence-on-every-vote-delegate-button")
+  267 |         .click()
+  268 |     );
+  269 | 
+  270 |     const balance = await adaBalance(wallet!);
+  271 |     await expect(
+  272 |       page.getByText(
+  273 |         `You have delegated ₳${correctDRepDirectoryFormat(balance)}`
+  274 |       )
+  275 |     ).toBeVisible({
+  276 |       timeout: 60_000,
+  277 |     });
+  278 |   });
+  279 | });
+  280 | 
+  281 | test.describe("Delegated ADA visibility", () => {
+  282 |   test.use({
+  283 |     walletName: "adaHolder06",
+  284 |     singleUseWallet: true,
+  285 |     // A second stake key reported as registered, so the app has two to choose
+  286 |     // from. The page preselects the wallet's own key, which the delegation
+  287 |     // uses. The extra key is registered on chain too, so the wallet reports
+  288 |     // only what is true; it is never changed, so one per run is enough.
+  289 |     pageWallet: [
+  290 |       async ({}, use) => {
+  291 |         const other = await stakeRegisteredWallet("2W:extraStake", 5);
+  292 |         await use({
+  293 |           extraRegisteredPubStakeKeys: [other.stake.public],
+  294 |           extraRewardAddresses: [other.rewardAddress],
+  295 |         });
+  296 |       },
+  297 |       { scope: "test", timeout: 3 * environments.txTimeOut },
+  298 |     ],
+  299 |   });
+  300 | 
+  301 |   test("2W. Should show my delegated ADA to the DRep", async ({
+  302 |     page,
+  303 |     wallet,
+  304 |   }, testInfo) => {
+  305 |     test.setTimeout(testInfo.timeout + environments.txTimeOut);
+  306 | 
+  307 |     const dRepDirectoryPage = new DRepDirectoryPage(page);
+  308 |     await dRepDirectoryPage.goto();
+  309 | 
+  310 |     await dRepDirectoryPage.delegateToDRep(await dRepIdOf("dRep01"));
+  311 | 
+  312 |     const adaHolderVotingPower = await adaBalance(wallet!);
+  313 |     await expect(
+  314 |       page.getByText(
+  315 |         `You have delegated ₳ ${correctDRepDirectoryFormat(adaHolderVotingPower)}`
+  316 |       )
+  317 |     ).toBeVisible({ timeout: 60_000 });
+  318 | 
+  319 |     await page.goto("/");
+  320 |     await expect(
+  321 |       page.getByText(
+  322 |         `Your Voting Power of ₳${correctDelegatedVoteAdaFormat(adaHolderVotingPower)} is Delegated to`
+  323 |       )
+  324 |     ).toBeVisible({ timeout: 60_000 });
+  325 |   });
+  326 | });
+  327 | 
+  328 | test.describe("Unregistered stake key", () => {
+  329 |   // A new user: the wallet holds ADA but its stake key was never registered.
+  330 |   test.use({
+  331 |     walletName: "2Y:newHolder",
+  332 |     singleUseWallet: true,
+  333 |     stakeRegistered: false,
+  334 |   });
+  335 | 
+  336 |   test("2Y. Should register the stake key with the first delegation", async ({
+  337 |     page,
+  338 |     wallet,
+  339 |   }, testInfo) => {
+  340 |     test.setTimeout(testInfo.timeout + environments.txTimeOut);
+```

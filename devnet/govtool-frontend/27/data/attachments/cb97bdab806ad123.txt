@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qqusczt0mpld3qel8fdenwtgr7z29er87t6ascqhzds5t4jqre4qeqmreexgf9884z9ps02zfmga2p3sf0l37gr6a3nqpsqqh9
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded aliquam metadata to bucket
+ℹ Waiting for tx completion: ab5e2a6c58d87e476c0a1e0f782438c0d9dfc244f7552208da63f11cdc25df0f
+✔ Tx completed

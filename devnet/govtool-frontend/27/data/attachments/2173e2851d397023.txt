@@ -1,0 +1,9 @@
+✔ Uploaded Edwardo-06ea136c metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: a5ac9c1155c045e342f774cb7ff641edb61d4917b3b8652498af49fb0721e50a
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 26a881f8-fd96-4808-9cd5-366c416911d4-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 5688db0488e6b7879b98c64da1db9c0d764f97ed2c6a1a3ada600d3617991672
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

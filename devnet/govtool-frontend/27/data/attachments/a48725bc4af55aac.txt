@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qraqf7vwsleyexjx2qnetyp23eafetnmycfgtdzrtdxhsss95umj5usjt6s5kjgumm2flplrypxr24va26lyc67lcumq9z5xlc
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded earum metadata to bucket
+ℹ Waiting for tx completion: 384f7eb93a205108eae5660d0a59a7985bdea8e36a3354e98455c48ef067995d
+✔ Tx completed

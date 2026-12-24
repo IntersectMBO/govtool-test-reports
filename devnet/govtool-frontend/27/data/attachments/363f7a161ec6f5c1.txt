@@ -1,0 +1,4 @@
+✔ Uploaded Johnathon.jsonld metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 5be0767fbccdd0173734b5079c8e70b74b563a915a3516186e630b6d5c8fbbc5
+✔ Tx completed
