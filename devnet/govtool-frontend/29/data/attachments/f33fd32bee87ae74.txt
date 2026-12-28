@@ -1,0 +1,9 @@
+✔ Uploaded Annalise-db963f34 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: ff79729d227ceaeb193ce3f46f53aebc2e71c395a5c82879576be5d28bacf013
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded e9b6a542-dbe3-45c1-9be5-730e8dc65234-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 5160c3bae79ed6f855638b3d0409f4e5717be86e811431edb17e01a5340093c2
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

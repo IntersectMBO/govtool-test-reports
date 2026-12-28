@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qq3dgdstyjkttself2537pmqp642lrawm63lxm80pl6l8u2am45wfzy52fhgcv3w4h09930pcm6thldsm4axkv45aysqjn3qhd
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+3
+✔ Uploaded synagoga metadata to bucket
+ℹ Waiting for tx completion: ebe2b21f272bd1c5c236c486f181df67a8c8d444e8f80f7599544f60fd5a1c39
+✔ Tx completed

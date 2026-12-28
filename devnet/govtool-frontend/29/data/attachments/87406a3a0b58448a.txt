@@ -1,0 +1,4 @@
+✔ Uploaded Addison.jsonld metadata to bucket
+ℹ Waiting for tx completion: 6befc4134e3a0b745430de6c31697f79d03d05bda36dce65e2d449b0f7055585
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

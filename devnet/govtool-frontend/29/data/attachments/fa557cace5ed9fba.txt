@@ -1,0 +1,9 @@
+✔ Uploaded Jarret-65ef223b metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 7871529559500b7df9e7831abc6294d10d64d98c02c57c0f2bdf67579997af55
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

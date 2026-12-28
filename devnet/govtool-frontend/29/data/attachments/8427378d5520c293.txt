@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qqhvfla2kce2rl034j82hjgm0er8q44dafnw43kyuxwecplfxhszypfeez8hamlfr2unwmlkqyqum927safrcwaq4x4q50gmz0
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded atrocitas metadata to bucket
+ℹ Waiting for tx completion: db4d872158d37949a98e842cad1db8a2bc14ad38a4e9c6538ec18f26ccd50bca
+✔ Tx completed

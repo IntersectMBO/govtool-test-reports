@@ -1,0 +1,268 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 2-delegation/delegation.loggedin.spec.ts >> DRep dependent tests >> 2J. Should search by DRep id and DRep givenname
+- Location: tests/2-delegation/delegation.loggedin.spec.ts:116:7
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.innerText: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid$="-drep-card"]').nth(3)
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: "Network: undefined"
+    - generic [ref=e7]: "|"
+    - link "Go to Mainnet" [ref=e8] [cursor=pointer]:
+      - /url: https://gov.tools/
+  - generic [ref=e9]:
+    - banner [ref=e10]:
+      - link "Skip to main content" [ref=e11] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /dashboard
+          - img "Cardano GovTool" [ref=e14]
+        - navigation "Main" [ref=e15]:
+          - link "Home" [ref=e16] [cursor=pointer]:
+            - /url: /dashboard
+          - link "DRep Directory" [ref=e17] [cursor=pointer]:
+            - /url: /dreps
+          - link "Governance Actions" [ref=e18] [cursor=pointer]:
+            - /url: /actions
+          - link "Governance Activity" [ref=e19] [cursor=pointer]:
+            - /url: /activity
+          - link "Guides" [ref=e20] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+        - generic [ref=e21]:
+          - button "Global Search" [ref=e22] [cursor=pointer]
+          - button "stake_t…7cr" [ref=e26] [cursor=pointer]
+          - button "Notifications" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: "0"
+          - button "Your governance profile" [ref=e37] [cursor=pointer]
+    - main [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - heading "Find your Delegate Representatives" [level=1] [ref=e47]
+            - paragraph [ref=e48]: Find your designated Representative and explore their role, responsibilities, and representation of your constituency.
+          - button [ref=e49] [cursor=pointer]
+        - generic [ref=e54]:
+          - heading "Delegation Options" [level=2] [ref=e55]
+          - button [ref=e57] [cursor=pointer]:
+            - paragraph [ref=e59]: Automated Voting Options
+            - img "arrow" [ref=e61]
+        - generic [ref=e62]:
+          - heading "Find a DRep" [level=2] [ref=e63]
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - textbox "Search for a DRep name or ID" [active] [ref=e70]: pytest DRep 0
+              - button "Clear search input" [ref=e71] [cursor=pointer]
+            - 'button "Status: All" [ref=e75] [cursor=pointer]':
+              - text: "Status:"
+              - generic [ref=e76]: All
+            - 'button "Sort by: Voting Activity" [ref=e79] [cursor=pointer]':
+              - text: "Sort by:"
+              - generic [ref=e80]: Voting Activity
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - text: "Active filters:"
+              - generic [ref=e85]: "1"
+            - generic [ref=e86]:
+              - generic [ref=e87]: "\"pytest DRep 0\""
+              - button "Remove filter pytest DRep 0" [ref=e88] [cursor=pointer]
+            - button "Clear all" [ref=e92] [cursor=pointer]
+          - paragraph [ref=e93]: Found 1 DRep out of a total of 6
+          - list [ref=e94]:
+            - listitem [ref=e95]:
+              - article [ref=e96]:
+                - generic [ref=e97]:
+                  - generic [ref=e98]: PD
+                  - generic [ref=e99]:
+                    - link "pytest DRep 0" [ref=e100] [cursor=pointer]:
+                      - /url: /dreps/drep1xadn8r2e4vcr7p74jnahhq6x4fjswp8umlyykxrfwje2707cqh9
+                    - generic [ref=e101]: Active
+                  - button "More actions for pytest DRep 0" [ref=e104] [cursor=pointer]
+                - generic [ref=e109]: Backend integration test fixture.
+                - generic [ref=e111]:
+                  - generic [ref=e112]:
+                    - generic [ref=e113]:
+                      - generic [ref=e114]: Voting power
+                      - generic [ref=e115]: ₳ 1,000
+                    - generic [ref=e116]:
+                      - generic [ref=e117]: Delegators
+                      - generic [ref=e118]: "1"
+                  - button "Delegate" [ref=e119] [cursor=pointer]
+          - navigation "Pagination" [ref=e120]:
+            - generic [ref=e121]:
+              - paragraph [ref=e122]: Showing 1–1 of 1 results
+              - generic [ref=e123]:
+                - paragraph [ref=e124]: "Rows per page:"
+                - generic [ref=e125]:
+                  - combobox [ref=e126] [cursor=pointer]: "12"
+                  - textbox: "12"
+            - generic [ref=e127]:
+              - button "Previous" [disabled]:
+                - generic: ←
+                - text: Previous
+              - button "1" [ref=e128] [cursor=pointer]
+              - button "Next" [disabled]:
+                - text: Next
+                - generic: →
+        - generic [ref=e131]:
+          - generic [ref=e133]:
+            - text: Governance
+            - heading "What is a DRep? Shape Cardano's future with your voice." [level=2] [ref=e134]
+            - paragraph [ref=e135]: Delegated Representatives (DReps) vote on governance actions on behalf of ADA holders. Learn how you can make an impact in Cardano's on-chain democracy.
+          - link "Learn about DReps" [ref=e136] [cursor=pointer]:
+            - /url: https://docs.gov.tools/cardano-govtool/using-govtool/dreps
+    - contentinfo [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - img "Cardano GovTool" [ref=e142]
+          - paragraph [ref=e143]: A clearer connection to Cardano governance.
+          - generic [ref=e144]:
+            - link "Guides" [ref=e145] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/using-govtool
+            - link "FAQs" [ref=e146] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/faqs
+            - link "Intersect ↗" [ref=e147] [cursor=pointer]:
+              - /url: https://www.intersectmbo.org/
+        - generic [ref=e148]:
+          - paragraph [ref=e149]: © 2026 GovTool
+          - generic [ref=e150]:
+            - link "Privacy policy" [ref=e151] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/privacy-policy
+            - link "Terms of Use" [ref=e152] [cursor=pointer]:
+              - /url: https://docs.gov.tools/legal/terms-of-use
+            - link "Help" [ref=e153] [cursor=pointer]:
+              - /url: https://docs.gov.tools/cardano-govtool/support
+            - button "Feedback" [ref=e154] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  26  |   }
+  27  | });
+  28  | 
+  29  | test("2D. Should show delegation options in connected state", async ({
+  30  |   page,
+  31  | }) => {
+  32  |   const dRepDirectoryPage = new DRepDirectoryPage(page);
+  33  |   await dRepDirectoryPage.goto();
+  34  | 
+  35  |   // Verifying automatic delegation options
+  36  |   await dRepDirectoryPage.automaticDelegationOptionsDropdown.click();
+  37  |   await expect(dRepDirectoryPage.abstainDelegationCard).toBeVisible();
+  38  |   await expect(dRepDirectoryPage.signalNoConfidenceCard).toBeVisible();
+  39  | 
+  40  |   expect(await dRepDirectoryPage.delegateBtns.count()).toBeGreaterThanOrEqual(
+  41  |     2
+  42  |   );
+  43  | });
+  44  | 
+  45  | test("2X_1. Should include info button and voting power on the Abstain card", async ({
+  46  |   page,
+  47  | }) => {
+  48  |   const dRepDirectoryPage = new DRepDirectoryPage(page);
+  49  |   await dRepDirectoryPage.goto();
+  50  | 
+  51  |   await dRepDirectoryPage.automaticDelegationOptionsDropdown.click();
+  52  | 
+  53  |   await expect(
+  54  |     dRepDirectoryPage.abstainDelegationCard.getByText("₳")
+  55  |   ).toBeVisible();
+  56  | 
+  57  |   await expect(dRepDirectoryPage.abstainInfoButton).toBeVisible();
+  58  | });
+  59  | 
+  60  | test("2X_2. Should include info button and voting power on the Signal-No-Confidence card", async ({
+  61  |   page,
+  62  | }) => {
+  63  |   const dRepDirectoryPage = new DRepDirectoryPage(page);
+  64  |   await dRepDirectoryPage.goto();
+  65  | 
+  66  |   await dRepDirectoryPage.automaticDelegationOptionsDropdown.click();
+  67  | 
+  68  |   await expect(
+  69  |     dRepDirectoryPage.signalNoConfidenceCard.getByText("₳")
+  70  |   ).toBeVisible();
+  71  | 
+  72  |   await expect(dRepDirectoryPage.signalNoConfidenceInfoButton).toBeVisible();
+  73  | });
+  74  | 
+  75  | test.describe("DRep dependent tests", () => {
+  76  |   let dRepGivenName: string;
+  77  |   let dRepId: string;
+  78  |   let dRepDirectoryPage: DRepDirectoryPage;
+  79  | 
+  80  |   test.beforeEach(async ({ page }) => {
+  81  |     ({ dRepDirectoryPage, dRepId, dRepGivenName } =
+  82  |       await fetchFirstActiveDRepDetails(page));
+  83  |   });
+  84  | 
+  85  |   test("2T. Should show warning message on delegation when insufficient funds", async ({
+  86  |     page,
+  87  |   }) => {
+  88  |     await dRepDirectoryPage.searchInput.fill(dRepId);
+  89  |     await page.getByTestId(`${dRepId}-delegate-button`).click();
+  90  |     await page.getByTestId("continue-to-wallet-button").click();
+  91  | 
+  92  |     await expect(dRepDirectoryPage.delegationErrorModal).toBeVisible({
+  93  |       timeout: 60_000,
+  94  |     });
+  95  |     await expect(dRepDirectoryPage.delegationErrorModal).toHaveText(
+  96  |       /UTxO Balance Insufficient/
+  97  |     );
+  98  |   });
+  99  | 
+  100 |   test("2I. Should check validity of DRep Id", async () => {
+  101 |     await dRepDirectoryPage.searchInput.fill(dRepId);
+  102 |     await expect(dRepDirectoryPage.getDRepCard(dRepId)).toBeVisible({
+  103 |       timeout: 60_000,
+  104 |     });
+  105 | 
+  106 |     const invalidDRepId = fromHex("drep", randomBytes(28).toString("hex"));
+  107 | 
+  108 |     await dRepDirectoryPage.searchInput.fill(invalidDRepId);
+  109 | 
+  110 |     await expect(dRepDirectoryPage.NoDRepText).toBeVisible();
+  111 |     await expect(
+  112 |       dRepDirectoryPage.getDRepCard(invalidDRepId)
+  113 |     ).not.toBeVisible();
+  114 |   });
+  115 | 
+  116 |   test("2J. Should search by DRep id and DRep givenname", async () => {
+  117 |     // search by dRep Id
+  118 |     await dRepDirectoryPage.searchInput.fill(dRepId);
+  119 |     await expect(dRepDirectoryPage.getDRepCard(dRepId)).toBeVisible();
+  120 | 
+  121 |     // search by dRep givenname
+  122 |     await dRepDirectoryPage.searchInput.fill(dRepGivenName);
+  123 |     const searchDRepCards = await dRepDirectoryPage.getAllListedDReps();
+  124 | 
+  125 |     for (const dRepCard of searchDRepCards) {
+> 126 |       expect((await dRepCard.innerText()).includes(dRepGivenName));
+      |                              ^ Error: locator.innerText: Test timeout of 90000ms exceeded.
+  127 |     }
+  128 |   });
+  129 | });
+  130 | 
+```

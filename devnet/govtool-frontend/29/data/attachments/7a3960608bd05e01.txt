@@ -1,0 +1,7 @@
+✔ Uploaded Lazaro-920db034 metadata to bucket
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 0e4b2fd5ceb224b5030263ac5081b0c9dea7d43425086ecb5198a5cf1e3d5012
+✔ Tx completed

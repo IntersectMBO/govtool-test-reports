@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qr36q8skew565tpgmtznv74easelr9n9zwh3nfzymsnr3u25kqwv43qcnhfwr3x8lq5ev7gcn3hwg462ug30p39zxpxqtllxet
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded tremo metadata to bucket
+ℹ Waiting for tx completion: d7a20b8b6553b207474adaf4b00c3c4095bd2e82f14133ab85cddbc4522cf2fc
+✔ Tx completed

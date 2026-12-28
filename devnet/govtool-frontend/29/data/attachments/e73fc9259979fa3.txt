@@ -1,0 +1,4 @@
+✔ Uploaded Lisa.jsonld metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 00bd3537055607a2114c55728b9d49d0087e80bdba5a5ca2733055e14d9b73b8
+✔ Tx completed

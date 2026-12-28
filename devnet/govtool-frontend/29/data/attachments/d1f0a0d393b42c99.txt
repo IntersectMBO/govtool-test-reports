@@ -1,0 +1,9 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 6315e33a54807217b6c15b615f4b34f167089c70fe3a36648b27eab1a3757324
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: fc968623d0ec1b5b0408fec9081b23a3340705dbe3b5773f4abec2a259fa8d14
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
