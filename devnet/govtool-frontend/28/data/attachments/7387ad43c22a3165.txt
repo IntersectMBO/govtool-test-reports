@@ -1,0 +1,4 @@
+✔ Uploaded Samson.jsonld metadata to bucket
+ℹ Waiting for tx completion: e3601740c2ed5b32a9506c7f936a6d86870dbde28c78c2d13c727499aa96473a
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

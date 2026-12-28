@@ -1,0 +1,6 @@
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Isom.jsonld metadata to bucket
+ℹ Waiting for tx completion: 5a3f3afeaa8d53f114f7e6e7fe20200042441401610b1bd2c42c1a9320e60a47
+✔ Tx completed

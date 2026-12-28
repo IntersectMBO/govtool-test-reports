@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpqvfs953dvdk43fv66w6ad8ecvaj52s9djyr235jyrjqrp3uhh5k86yk2y8yn39fe6reppqq432czg5cvpqkh3chqmqgcpgla
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded thesis metadata to bucket
+ℹ Waiting for tx completion: da7bf45cd8ada5c72be88613f1189cde9f0d37fcae45cd5a78dd601359342955
+✔ Tx completed

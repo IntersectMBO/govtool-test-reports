@@ -1,0 +1,6 @@
+✔ Uploaded Denis-ceefc6d8 metadata to bucket
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: f53a6dfba73aa804f665f552d454cbce62ad4c92edd28de14b509d0eb1887bd3
+✔ Tx completed

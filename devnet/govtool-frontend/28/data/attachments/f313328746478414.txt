@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qr7f53f7ye00p02w0q5dznp4mcexywv6eee6ffh2j4g589htz0xqam9r0gdpgf6l0303cjxzpzskujevrk8mn5hxfvcshmqj47
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded adamo metadata to bucket
+ℹ Waiting for tx completion: 0461933cb3b1e41cb8e213bcc0a2cbfaeab22513f569c6657c8f86f113a861f4
+✔ Tx completed

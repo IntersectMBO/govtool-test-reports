@@ -1,0 +1,5 @@
+✔ Uploaded Damon.jsonld metadata to bucket
+ℹ Waiting for tx completion: de975b6ffefca1ab1b6e2b0405d4d3c759c097ab808f1da1c90f907581bff8bd
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

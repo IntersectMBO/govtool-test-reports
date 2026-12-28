@@ -1,0 +1,9 @@
+✔ Uploaded Henderson-d97824f6 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 71ab416976e8cb70d28eba8d2bac838c935c3f5c7101c31e69826eef9d8e35dc
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded c25ae1dd-30e3-4521-8f60-8750d4c2dffb-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 5c66d69999319b696b0f50bc9465a14421dc68cd6493a0f8fccbd026771b4e32
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

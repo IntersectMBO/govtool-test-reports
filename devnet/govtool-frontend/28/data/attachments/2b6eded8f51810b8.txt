@@ -1,0 +1,8 @@
+✔ Uploaded Era-ae2eacf9 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: c0037a5f25f7f1aaf2ad7c7be15bfbf57673b9f04ac7d5beba73270f23ba467a
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

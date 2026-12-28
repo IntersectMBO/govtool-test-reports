@@ -1,0 +1,6 @@
+✔ Uploaded Ignacio-1f9100e2 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 6a3ff86a-1abb-4927-8a62-d2dd14df3a86-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 76978c0ccb422b99d0ae13365109b3c306a990c84d9817c69b3142bb7c432832
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

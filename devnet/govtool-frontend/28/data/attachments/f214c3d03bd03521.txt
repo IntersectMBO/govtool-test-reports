@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qrps23v0lq2an9cekf5zvhtks36kmhs6m7hg9x6tau40c2k5pujdawyvt5flq34c7ux0jl6hhj0g237j4ce64mct9qpqyw09aw
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded tepesco metadata to bucket
+ℹ Waiting for tx completion: e14ef8ee2ec450de4df835e7d68ac27ff1429bcee29959d3d5375d6b3a4d5de6
+✔ Tx completed
