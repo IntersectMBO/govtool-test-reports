@@ -1,0 +1,9 @@
+✔ Uploaded Josiane-34a3b6fb metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: e4814e4438c8ca9c5b96df3c3b5ac740e5d76346b712efe163162bdd9520218b
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded e5891496-8b12-461b-bbdf-59fba9f77039-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 41f8bcc3a080a070ea7cf43f34a0a081e22a3c01427d8a73c2caa8f3c8bcda1c
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

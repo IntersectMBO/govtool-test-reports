@@ -1,0 +1,5 @@
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✔ Uploaded Holly.jsonld metadata to bucket
+ℹ Waiting for tx completion: 2723a8d3040a1682c43d4b1c272464fea3e1cfc98d82d4a17bad93b14fc47bb0
+✔ Tx completed

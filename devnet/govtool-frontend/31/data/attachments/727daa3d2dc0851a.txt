@@ -1,0 +1,7 @@
+✔ Uploaded Margaret-698df456 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: d25c4f733468a43b97fb3fa72972d778c7c36b730341a3c1885030bf2c3d6675
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

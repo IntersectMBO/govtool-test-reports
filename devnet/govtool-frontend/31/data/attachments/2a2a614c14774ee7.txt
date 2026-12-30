@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qq24kwp4lgehu05y3efqp4k3dl4nlahy9skt3slzrmcpa0nyl4me7kdzfsxs7r2r0ytnysjpnfq2l8um6059nsde0a9qarg7ql
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded cultura metadata to bucket
+ℹ Waiting for tx completion: 640ad12b112f4668d4fe82c6cfb1a168d80b74b9bd744b9a619e27ccccd2c545
+✔ Tx completed

@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qrxtdv57u52heekzlldh08ahhdxt5kce9lmgww6ff2au0ms30ryzctyc20tts50rvu3w6swwjtwytvq08gjrnk7p574q7ex073
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded amplus metadata to bucket
+ℹ Waiting for tx completion: f4added96642d2a354df870e023f8423125078416f44467b2c49c86e4e9217ee
+✔ Tx completed

@@ -1,0 +1,4 @@
+✔ Uploaded Anderson-738294aa metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 60bb90b11653c29a61b6005f712d52a47bf56ba0cdf7abb57c23567934b68b2a
+✔ Tx completed

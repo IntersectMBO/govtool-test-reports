@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qq86qha6emh3zgm40lnwu22v3zzxwkw6mrkx4uu3mpx6zurs5tts5kzg0q5zultepl9h22u5xpj8y2acdahz4w7xjmcsk2rwl7
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+3
+✔ Uploaded blanditiis metadata to bucket
+ℹ Waiting for tx completion: 04526322caae8ea376fa6330bf7e514e6bc2b8a9ea5568e1f9fb71df0db015b4
+✔ Tx completed

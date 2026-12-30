@@ -1,0 +1,6 @@
+✔ Uploaded Kaleigh-8f6b6660 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 53aeec08-bc5d-4d85-a956-3fc29a624069-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 3eee62096877a773220480872b38dff5a0e2634c95d24105402bbdd7e8bad142
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

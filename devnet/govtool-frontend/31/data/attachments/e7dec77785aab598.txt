@@ -1,0 +1,4 @@
+✔ Uploaded Alberta.jsonld metadata to bucket
+ℹ Waiting for tx completion: f523b2c59bf480af3f6e75228f4fe4b349b96e448d7ae1545a0a75f3b2171a5b
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

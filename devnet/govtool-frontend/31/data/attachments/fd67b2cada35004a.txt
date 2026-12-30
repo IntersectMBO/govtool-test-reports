@@ -1,0 +1,7 @@
+✔ Uploaded Ciara-aad48c47 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 361e8376a5348c7e44bd03cd487a47cf307802408d8ae29f47bc2a10a9a80396
+✔ Tx completed
