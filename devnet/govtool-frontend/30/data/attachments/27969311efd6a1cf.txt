@@ -1,0 +1,4 @@
+✔ Uploaded Emilie.jsonld metadata to bucket
+ℹ Waiting for tx completion: 741073513a4242c4bc2ad173767e6a5e6a2e59c90c14c7ca6ba779baef8d0414
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

@@ -1,0 +1,9 @@
+wallet balance 1019.819495
+wallet address addr_test1qq2jgsyczde86spcp7dtz6wfxjds6yr929gxafx4vvw40s9y6qgm0ntswxvljlz059vn4glqgguadmkutxyqjcz6utrq6qfraq
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+✔ Uploaded guardrail-script metadata to bucket
+2
+✔ Uploaded atavus metadata to bucket
+ℹ Waiting for tx completion: a0a5ffb2978403550950a1a1a3c1353032e96260eefee2012819dcd40efe2e0b
+✔ Tx completed

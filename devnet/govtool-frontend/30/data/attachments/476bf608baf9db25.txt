@@ -1,0 +1,4 @@
+✔ Uploaded Reagan.jsonld metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: c89f58d5af94ef6df1824e2d898460e8dd92c90b9e3c9eb54599b395e2da5c50
+✔ Tx completed

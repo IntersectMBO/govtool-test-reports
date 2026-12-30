@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qz7a6m8crv3rpl8axal9y6q9jl9nxargyszs73wr3f6p882lgxw36078s5ltwhs9gjrp7g032n4qphwc5sa9f6p585cs0lu9zq
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+0
+✔ Uploaded cubitum metadata to bucket
+ℹ Waiting for tx completion: c8faddc0aefc557d73ba4ceb115c1a75f25697fc840841174a9ccaf787eed5c5
+✔ Tx completed

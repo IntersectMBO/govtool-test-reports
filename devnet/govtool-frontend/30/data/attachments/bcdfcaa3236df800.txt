@@ -1,0 +1,5 @@
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded Florida.jsonld metadata to bucket
+ℹ Waiting for tx completion: e8be1e2efcb793f9969f7945aec374bcb0a146572025ee4ef36a013ee8417488
+✔ Tx completed

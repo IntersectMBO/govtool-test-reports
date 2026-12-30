@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qr9llwajaq85g63r5xjmu5kqzeudsqg8y2ce0e0zm942vhreyghqmq9f5rx9xw803wykjyww9lkn8jydhc2lkkn2wzustqjc27
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+1
+✔ Uploaded admoveo metadata to bucket
+ℹ Waiting for tx completion: 54c477bc29edaf627136c4e3c7d1365ceb0b083a294f5b20017508eed2eaec03
+✔ Tx completed

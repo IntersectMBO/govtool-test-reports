@@ -1,0 +1,4 @@
+✔ Uploaded Morton-395bd6b8 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: bef748e5f92aa25d9bb41de7c3e2b0d5663109c606b8a5d229de98cdade6c18b
+✔ Tx completed

@@ -1,0 +1,9 @@
+✔ Uploaded Benjamin-2b999c95 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 07743de07c807aebb131625f0911174fa403b3829ae750528900a9ee4e0c3719
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded 96ea17a6-6831-4a83-8ac0-559fcae04626-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: e40d62b219177dddb4898ddf8123f0dc2dee8d431469e8f057c17147d7979f6e
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

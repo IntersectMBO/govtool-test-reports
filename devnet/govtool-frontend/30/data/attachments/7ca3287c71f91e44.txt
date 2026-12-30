@@ -1,0 +1,5 @@
+✔ Uploaded Eden.jsonld metadata to bucket
+ℹ Waiting for tx completion: c84b29772c05e95ee306e6438cc92dec7bdea594ff717d79dd343f5e7dd7c113
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

@@ -1,0 +1,6 @@
+✔ Uploaded Zachery-2e744740 metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 0940d4b4b53611f63ceb963432f6a4ae7fafe81408fc8545d73b62780af6664a
+✔ Tx completed

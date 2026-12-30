@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qz9rl8m8gn4d9emynzn9rup40hlag7q0x2n8fa9n28m9u3g9npj7j6pgjalhl50gs8wzwjauhvd9mn3rw0ru29u0kvdqs3srku
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded dolores metadata to bucket
+ℹ Waiting for tx completion: 2492e41400757b60cf9adf353834b77967f7dc6c6f5397c78b731ee0276363ae
+✔ Tx completed
