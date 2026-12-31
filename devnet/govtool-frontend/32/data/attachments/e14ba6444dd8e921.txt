@@ -1,0 +1,7 @@
+✔ Uploaded Granville-038464af metadata to bucket
+✖ Failed to load resource: net::ERR_HTTP2_PROTOCOL_ERROR
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 6db1ebff3b8b66f6b00588d211ee38d70482d2b1eaa1eb696be07a7678a36398
+✔ Tx completed

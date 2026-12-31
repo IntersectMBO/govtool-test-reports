@@ -1,0 +1,9 @@
+✔ Uploaded Angelina-c7635d2d metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 5ff43835f95cded46cf3f9aa81871066adb965b62e013a1ede14212d32b7c9a5
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded a7c02315-fc1a-4035-87c8-7075404bb1d1-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: 2fd7523a8765ad6d2485ab3d87219a4240d3061e5103083d6e2e35aaca94df71
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

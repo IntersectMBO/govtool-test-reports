@@ -1,0 +1,5 @@
+✔ Uploaded Kasandra.jsonld metadata to bucket
+ℹ Waiting for tx completion: a3866e6570a84374b6f26d61753cca8b0aed30da9c66937a9ca24116a21eed1b
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

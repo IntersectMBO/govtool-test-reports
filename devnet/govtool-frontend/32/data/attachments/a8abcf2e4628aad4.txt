@@ -1,0 +1,4 @@
+✔ Uploaded Amelia.jsonld metadata to bucket
+ℹ Waiting for tx completion: 170d1bbbdd7b9858c65b655e0380973bf772785ceb0c76634e3d41357fe8b7b9
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

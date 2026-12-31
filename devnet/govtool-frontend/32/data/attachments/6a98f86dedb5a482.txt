@@ -1,0 +1,6 @@
+✔ Uploaded Ike-f5741def metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✔ Uploaded fa034620-5f3d-48d3-9fa5-e620eb330829-Vote_Context.jsonld metadata to bucket
+ℹ Waiting for tx completion: a73e8e2eebbda103bfa1789ae9caccfd878f836b7e5b98f8da38c21519125e25
+✔ Tx completed
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)

@@ -1,0 +1,4 @@
+✔ Uploaded Alyssa.jsonld metadata to bucket
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+ℹ Waiting for tx completion: 956836ec974275efe6dedebda507f981ca1e2b1563db2e9431d8a54406deaed0
+✔ Tx completed

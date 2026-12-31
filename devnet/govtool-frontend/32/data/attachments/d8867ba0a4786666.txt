@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpp64wp9v2qr82mx9ffjsszgqrqquk480lj8r02fqs0sfsumpu03jrukczd72ksfxxmw9d8cdvwazt0y8xn4r6qu9q8qfv2jfd
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+3
+✔ Uploaded abduco metadata to bucket
+ℹ Waiting for tx completion: 47226e41b825525a91991b81c120b96af6839d8d3dbad9f674cfeef72ae7281b
+✔ Tx completed

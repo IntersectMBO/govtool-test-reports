@@ -1,0 +1,8 @@
+wallet balance 1019.819495
+wallet address addr_test1qpxvq7yewntnqncms20agjlnmqs2qg8546kvxfjuuqkapt6l8wryldxlt0m7rsnl4wlt0a4hlln2sy4z5usd98rggkxswweyuw
+✖ Failed to load resource: the server responded with a status of 404 (Not Found)
+✖ Failed to load resource: the server responded with a status of 400 (Bad Request)
+4
+✔ Uploaded amicitia metadata to bucket
+ℹ Waiting for tx completion: 88dc3a03b1de4bfe947a5f7e13cc92d1ece2a51540e04f431afd1a7e014f5a93
+✔ Tx completed
